@@ -49,8 +49,8 @@ Through human creative direction and generative AI collaboration, the goal was t
   {
     title: "Get Off My Lawn",
     genre: "Pop-punk, comedy",
-    audio: "",
-    cover: "",
+    audio: "audio/get-off-my-lawn.mp3",
+    cover: "images/get-off-my-lawn.jpg",
     suno: "",
     inspiration: `
 Get Off My Lawn is a humorous exploration of the inevitable moment when we realize we have become the older generation we once made fun of.
@@ -63,7 +63,69 @@ The musical direction deliberately draws inspiration from early 2000s pop-punk, 
 
 Through human creative direction and generative AI collaboration, the goal was to create a comedic performance that resonates across generations, reminding listeners that getting older is inevitable, but taking ourselves too seriously is entirely optional.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+I used to be the one they’d ask
+“What does that mean?” I’d answer fast
+I kept up with the latest slang
+Knew every phrase the cool kids sang
+Now conversations pass me by
+I nod and smile, don’t even try
+I hear “that’s mid” and “it’s all gas”…
+Then Google what they said right after that
+
+[Chorus]
+
+Skibidi this and sigma that
+You say I’m cooked, I don’t react
+Rizz and vibes and “that’s so fire”
+This new language I can’t acquire
+“Sus” and “gyatt” and even “delulu”
+Hearing em talk like they practicin voodoo
+It Wasn’t that long ago I felt young…
+Man, I’m getting old— damn kids, get off my lawn!
+
+[Verse 2]
+
+I scroll through TikTok late at night
+Trying to learn from short sound bytes
+Call someone “Ohio” when they playin’
+Apparently doesn’t mean they live in Dayton
+But deep inside I know the truth
+This isn’t mine, it’s all for youth
+I had my run, I had my call…
+Now Don’t understand anything at all
+
+[Chorus]
+
+Skibidi this and sigma that
+You say I’m cooked, I don’t react
+Rizz and vibes and “that’s so fire”
+This new language I can’t acquire
+“Sus” and “gyatt” and even “delulu”
+Hearing em talk like they practicin voodoo
+It Wasn’t that long ago I felt young…
+Man, I’m getting old— damn kids, get off my lawn!
+
+[Bridge]
+
+We were legit, yeah straight up dope
+Fresh to death, man we had that flow
+No doubt, no diggity—we ran the show
+Now I’m outta touch, what the hell is “YOLO”?
+
+[Chorus]
+
+Skibidi this and sigma that
+You say I’m cooked, I don’t react
+Rizz and vibes and “that’s so fire”
+This new language I can’t acquire
+“Sus” and “gyatt” and even “delulu”
+Hearing em talk like they practicin voodoo
+It Wasn’t that long ago I felt young…
+Man, I’m getting old— damn kids, get off my lawn!
+`
   },
   {
     title: "Betrayed",
@@ -115,8 +177,8 @@ Through human creative direction and generative AI collaboration, my goal was to
   {
     title: "Freud Me Once, Freud Me Twice",
     genre: "Dance-pop, comedy",
-    audio: "",
-    cover: "",
+    audio: "audio/freud-me-once.mp3",
+    cover: "images/freud-me-once.jpg",
     suno: "",
     inspiration: `
 Freud Me Once, Freud Me Twice is a theatrical comedy song that transforms the language of psychology and psychoanalysis into an unapologetically flirtatious pop anthem.
@@ -131,7 +193,120 @@ Through human creative direction and generative AI collaboration, my goal was to
 
 Ultimately, Freud Me Once, Freud Me Twice celebrates the ridiculousness of human desire while demonstrating that intellectual wordplay and accessible pop entertainment can coexist.
 `,
-    lyrics: ``
+    lyrics: `
+[Intro]
+
+Doctor, I’ve been having thoughts.
+Inappropriate thoughts.
+Recurring thoughts.
+About you
+Is that bad?
+
+[Verse 1]
+
+He walked in, now I need analysis
+One little look caused paralysis
+My superego said, “Have some class”
+My id said, “damn, look at that ass —”
+Psychologically, I’m doing fine
+Clinically? He should be mine
+Call it projection, call it fate
+Call me at nine, I’ll be free at eight
+
+[Pre-Chorus]
+
+Ooh, diagnose me
+Tell me what you see
+Is it unresolved desire
+Or is he just hot to me?
+
+[Chorus]
+
+Freud me once, Freud me twice
+Tell me why I like bad advice
+Read my mind, analyze
+See the lust burning in my eyes
+Freud me once, Freud me twice
+Tell me why wrong feels so right
+Ego, id, super-me
+Baby, you’re my favorite pathology
+
+[Post-Chorus]
+
+Freud, Freud, Freud me
+Psychoanalyze my body
+Freud, Freud, Freud me
+Tell me ’bout my mommy—
+No.
+We’re not doing that.
+
+[Verse 2]
+
+Ring the bell, I’m ready to go
+Pavlov would be proud as hell
+One look from you, I’m conditioned quick
+you’re my favorite stimulus
+Inkblot left, inkblot right
+Every single one looks like him tonight
+Maybe that says something deep
+Maybe I’m just running low on sleep
+
+[Pre-Chorus]
+
+Ooh, diagnose me
+What’s your expertise?
+I’ve got several complexes
+But modesty ain’t one of these
+
+[Chorus]
+
+Freud me once, Freud me twice
+Tell me why I like bad advice
+Read my mind, analyze
+See the lust burning in my eyes
+Freud me once, Freud me twice
+Tell me why wrong feels so right
+Ego, id, super-me
+Baby, you’re my favorite pathology
+
+[Bridge]
+
+According to Freud,
+every decision we make
+is driven by unconscious desire.
+So technically…
+This is science.
+
+[Breakdown]
+
+My id says yes
+My EGO says wait
+My SUPEREGO says
+“This is a terrible mistake”
+My id says yes
+Ego says maybe
+Superego left the building—
+So come and get me, baby!
+
+[Final Chorus]
+
+Freud me once, Freud me twice
+My better judgement’s paralyzed
+Read my mind, analyze
+You’re the only thought I can’t rationalize
+Freud me once, Freud me twice
+Please tell me why im so enticed
+Ego, id, super-me
+Baby, ruin my psychology
+
+[Outro]
+
+Doctor, have you reached a diagnosis?
+
+…Terminally horny.
+
+Fuck
+`
   },
   {
     title: "Kiss Me Like You Hate Me",
@@ -226,8 +401,8 @@ Like I hate you too.
   {
     title: "Letting Go",
     genre: "Pop",
-    audio: "",
-    cover: "",
+    audio: "audio/letting-go.mp3",
+    cover: "images/letting-go.jpg",
     suno: "",
     inspiration: `
 Letting Go explores the emotional exhaustion of investing in relationships where effort, attention, and affection are not reciprocated. Rather than focusing on heartbreak or confrontation, the song examines the quieter realization that constantly waiting to be chosen can come at the expense of one’s own happiness.
@@ -240,13 +415,75 @@ The musical direction combines vulnerable storytelling with powerful female voca
 
 Through human creative direction and generative AI collaboration, my goal was to create an emotionally relatable pop anthem that reminds listeners that sometimes the most empowering decision is to stop waiting for someone else to choose you and finally choose yourself.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+Every Friday I’d send the text
+Always hoping you’d answer next
+Made excuses every time you bailed
+Called it busy when plans all failed
+I kept thinking it’d change somehow
+Looking back, I don’t know how
+Funny what we’ll call enough
+When we’re scared to give someone up
+
+[Chorus]
+
+I found out peace is letting go
+Of people who never wanted to know
+There’s a whole wide world beyond that door
+I won’t beg for love anymore
+I’ll save my heart for those who stay
+Not those who only drift away
+I finally learned what I deserve
+And I’m done waiting for my turn
+
+[Verse 2]
+
+Now my phone is quiet most nights
+But somehow everything feels right
+The ones who care don’t make me guess
+They show up without being pressed
+Turns out love is simple too
+When it finds its way to you
+I stopped chasing yesterday
+And watched the right ones find their way
+
+[Chorus]
+
+I found out peace is letting go
+Of people who never wanted to know
+There’s a whole wide world beyond that door
+I won’t beg for love anymore
+I’ll save my heart for those who stay
+Not those who only drift away
+I finally learned what I deserve
+And I’m done waiting for my turn
+
+[Bridge]
+
+I can’t make somebody choose me
+I can’t change what they don’t see
+But I can choose where my heart belongs
+And finally sing a different song
+
+[Chorus]
+
+I found out peace is letting go
+Of people who never wanted to know
+There’s a whole wide world beyond that door
+I won’t beg for love anymore
+I’ll save my heart for those who stay
+Not those who only drift away
+I finally learned what I deserve
+And I’m done waiting for my turn
+`
   },
   {
     title: "One Small Decision",
     genre: "Country",
-    audio: "",
-    cover: "",
+    audio: "audio/one-small-decision.mp3",
+    cover: "images/one-small-decision.jpg",
     suno: "",
     inspiration: `
 One Small Decision explores how seemingly insignificant choices can fundamentally alter the course of our lives. The song begins with an ordinary decision on a Friday night and develops parallel narratives that illustrate how that single moment could lead to entirely different futures.
@@ -259,13 +496,96 @@ The recurring chorus connects these parallel narratives through a central reflec
 
 Through human creative direction and generative AI collaboration, my goal was to create a thought-provoking country song that encourages listeners to reflect on the countless decisions that have shaped their own lives and the infinite possibilities that exist within even the smallest moments.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+There’s music leaking through apartment walls
+Neighbors laughing down the hall
+Friend says “Come on, don’t stay in tonight”
+I’m halfway dressed and half in doubt
+Mirror asking who I’ll be
+The one who stays or the one who leaves
+Didn’t feel like destiny at the time
+Just choosing how to spend a Friday night
+
+[Chorus]
+
+One small decision in the blink of an eye
+A different road under a different sky
+Five quiet seconds no one sees
+Changing the branches of a thousand trees
+Different house and a different view
+Different person loving you
+All the lives that could have been
+Started with one small decision
+
+[Verse 2]
+
+I went out and met a boy
+Laughing in the corner booth
+One First date turned to five years more
+And a little house with a yellow roof
+Pictures hanging in the hall
+Dogs running through the yard
+Funny how a Friday night
+Can carry you so far
+
+[Chorus]
+
+One small decision in the blink of an eye
+A different road under a different sky
+Five quiet seconds no one sees
+Changing the branches of a thousand trees
+Different house and a different view
+Different person loving you
+All the lives that could have been
+Started with one small decision
+
+[Verse 3]
+
+But I could’ve stayed and locked the door
+Worked on my craft throughout the night
+Found a breakthrough in the silence
+Put my name into the spotlight
+Now it’s flights to different cities
+Views I never thought I’d see
+Funny how a Friday night
+Rewrites who you get to be
+
+Different house and a different view
+Different person loving you
+Every life we ever live
+Begins with one small decision
+
+Every life is built this way
+Tiny turns we never weigh
+
+Moments slipping through our hands
+Before we understand
+
+Every love and every loss
+Every bridge we never cross
+
+All of it begins somewhere
+With a choice made unaware
+
+[Chorus]
+
+One small decision in the blink of an eye
+A different road under a different sky
+Five quiet seconds no one sees
+Changing the branches of a thousand trees
+Different house and a different view
+Different person loving you
+Every life we ever live
+Begins with one small decision
+`
   },
   {
     title: "Phoenix",
     genre: "Cinematic rock",
-    audio: "",
-    cover: "",
+    audio: "audio/phoenix.mp3",
+    cover: "images/phoenix.jpg",
     suno: "",
     inspiration: `
 Phoenix explores the struggle to maintain one’s identity and self-worth in a world where public criticism and outside opinions can become overwhelming.
@@ -278,7 +598,85 @@ The cinematic rock performance reinforces this transformation through powerful v
 
 Through human creative direction and generative AI collaboration, my goal was to create an empowering rock anthem that reminds listeners that their identity is not determined by the opinions of others, but by their own ability to rise again.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+Headlines written days before
+Counting me out at the core
+Comment threads and highlight reels
+Breaking down what pressure feels
+They dissect my every move
+Chart my losses, doubt my groove
+Waiting for that fragile sign
+That I was never built for prime
+
+[Chorus]
+
+You tried to live inside my head
+Fed me doubt in what you said
+Called me close but not enough
+Betting the weight would be too much
+But I breathe slow, and let it pass
+Steel don’t bend, it’s built to last
+Now I’m spreading my wings, ready for flight —
+Like a phoenix cutting through the darkest night
+
+I rise!
+I ignite!
+I soar!
+
+[Verse 2]
+
+Heartbeat trying to race ahead
+Old mistakes replay instead
+Ghosts of moments lost before
+Knocking softly at the door
+Hands feel heavy for a breath
+Mind goes searching right to left
+But I anchor in the now
+One slow breath — I own it now
+
+[Chorus]
+
+You tried to live inside my head
+Fed me doubt in what you said
+Called me close but not enough
+Betting the weight would be too much
+But I breathe slow, and let it pass
+Steel don’t bend, it’s built to last
+Now I’m spreading my wings, ready for flight —
+Like a phoenix cutting through the darkest night
+
+I rise!
+I ignite!
+I soar!
+
+[Bridge]
+
+The noise fades into air
+Like it was never really there
+Heartbeat steady, crystal clear
+Pressure doesn’t live in fear
+This is what I trained to face
+Not to run, but hold my place
+What once felt heavy in my chest
+Now feels like a solid armor vest
+
+[Chorus]
+
+You tried to live inside my head
+Fed me doubt in what you said
+Called me close but not enough
+Betting the weight would be too much
+But I breathe slow, and let it pass
+Steel don’t bend, it’s built to last
+Now I’m spreading my wings, ready for flight —
+Like a phoenix cutting through the darkest night
+
+I rise!
+I ignite!
+I soar!
+`
   },
   {
     title: "Written in the Stars",
@@ -302,8 +700,8 @@ Through human creative direction and generative AI collaboration, my goal was to
   {
     title: "Out of My Mind",
     genre: "Dance-pop",
-    audio: "",
-    cover: "",
+    audio: "audio/out-of-my-mind.mp3",
+    cover: "images/out-of-my-mind.jpg",
     suno: "",
     inspiration: `
 Out of My Mind explores the exhilarating loss of rational judgment that accompanies irresistible attraction. The song captures the internal conflict between recognizing the consequences of desire and willingly surrendering to it.
@@ -318,7 +716,83 @@ The musical direction draws inspiration from the glossy, energetic dance-pop of 
 
 Through human creative direction and generative AI collaboration, my goal was to demonstrate that intellectually playful lyrics, theatrical confidence, and infectious commercial pop can coexist within the same song.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+You walk in looking like an alibi
+Already rehearsed for when they ask me why
+I swore this time that I’d be sensible
+Then you smiled and made restraint impossible
+You’ve got the subtlety of caffeine
+At two A.M. inside my bloodstream
+I know your reputation’s less than pristine
+But good behavior’s getting so routine
+
+[Pre-Chorus]
+
+This is inconvenient
+Highly inadvisable
+Every red flag you’re waving
+Somehow looks incredible
+
+[Chorus]
+
+You got me out of my, out of my mind
+One look and I’m losing it every time
+I try to run, but you pull me right back
+Baby, you know just how to make me crack
+Out of my, out of my mind
+You’re the kind of wrong that feels so right
+I can’t stop, and I don’t wanna try
+You got me out of my, out of my mind
+
+[Verse 2]
+
+My friends have gathered all the evidence
+And They’ve reached a damning consensus
+Apparently my taste is indefensible
+I countered that you’re simply irresistible
+You’re like a gorgeous little catastrophe
+A walking lapse in better strategy
+And every time you get too close to me
+My self-control becomes a casualty
+
+[Pre-Chorus]
+
+I could block you, I could leave you
+I could finally disengage
+Then you weaponize that smile
+And my resolve evaporates
+
+[Chorus]
+
+You got me out of my, out of my mind
+One look and I’m losing it every time
+I try to run, but you pull me right back
+Baby, you know just how to make me crack
+Out of my, out of my mind
+You’re the kind of wrong that feels so right
+I can’t stop, and I don’t wanna try
+You got me out of my, out of my mind
+
+[Bridge]
+
+Call it chemistry, call it sabotage
+Call my better judgment a mirage
+Call it reckless, call it counterfeit
+If it’s a mistake, im committing it
+
+[Final Chorus]
+
+You got me out of my, out of my mind
+One look and I’m losing it every time
+I try to run, but you pull me right back
+Baby, you know just how to make me crack
+Out of my, out of my mind
+You’re the kind of wrong that feels so right
+I can’t stop, and I don’t wanna try
+You got me out of my, out of my mind
+`
   },
   {
     title: "No Permission Needed",
@@ -493,8 +967,8 @@ Oh my God!
   {
     title: "Shake the Whole Damn Ground",
     genre: "Pop rock",
-    audio: "",
-    cover: "",
+    audio: "audio/shake-the-whole-damn-ground.mp3",
+    cover: "images/shake-the-whole-damn-ground.jpg",
     suno: "",
     inspiration: `
 Shake the Whole Damn Ground was conceived as an anthem for standing beside those who cannot stand up for themselves. Rather than celebrating individual strength alone, the song explores the transformative power of compassion, solidarity, and collective courage.
@@ -511,7 +985,74 @@ Through human creative direction and generative AI collaboration, my goal was to
 
 Ultimately, the song is a reminder that we do not need to be heroes to change the world. Sometimes, we just need to refuse to walk away.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+You don’t have to wear a cape
+You don’t have to know what to say
+Sometimes all it really takes
+Is refusing to walk away
+When the loud drown out the weak
+When the silence feels too strong
+One voice saying “I’m with you”
+Can change where this story’s gone
+
+[Chorus]
+
+I’ll carry hope when yours runs dry
+Hold your dreams up to the sky
+Every broken heart belongs
+In a place where it grows strong
+Love was never meant to hide
+It was born to stand beside
+If they silence every sound
+We’ll shake the whole damn ground
+
+[Verse 2]
+
+Maybe we’ll be called naïve
+Maybe they’ll just roll their eyes
+Maybe standing in the fire
+Is the only way love survives
+The world is changed by ordinary hands
+Choosing not to let go
+Lighting someone else’s path
+Even when they don’t know
+
+[Chorus]
+
+I’ll carry hope when yours runs dry
+Hold your dreams up to the sky
+Every broken heart belongs
+In a place where it grows strong
+Love was never meant to hide
+It was born to stand beside
+If they silence every sound
+We’ll shake the whole damn ground
+
+[Bridge]
+
+If today your strength is gone
+Borrow mine until it’s back
+I’ll be steady through the storm
+I’ll help carry what you lack
+One day you’ll become the light
+For someone standing where you’ve been
+That’s how hope keeps growing…
+Again and again
+
+[Final Chorus]
+
+I’ll carry hope when yours runs dry
+Hold your dreams up to the sky
+Every broken heart belongs
+In a place where it grows strong
+Love was never meant to hide
+It was born to stand beside
+If they silence every sound
+We’ll shake the whole damn ground
+Until every voice is found…
+`
   },
   {
     title: "Unwrap You",
@@ -592,15 +1133,6 @@ All I wanna do is unwrap you!
 `
   },
   {
-    title: "I’ll Carry Hope",
-    genre: "Inspirational",
-    audio: "",
-    cover: "",
-    suno: "",
-    inspiration: ``,
-    lyrics: ``
-  },
-  {
     title: "Love, Fifteen, Thirty, Forty",
     genre: "Country, comedy",
     audio: "audio/love-fifteen-thirty-forty.mp3",
@@ -672,6 +1204,998 @@ Forehand-backhand-crosscourt, baseline, serve-and-smash,
 Drop-shot-lob-and-volley, better move your ass!
 Game-set-match, catch my breath, but here’s the funny part—
 We started out at love, now he’s servin’ for my heart!
+`
+  },
+  {
+    title: "Big Bowl of Not My Problem",
+    genre: "Pop, comedy",
+    audio: "audio/big-bowl-of-not-my-problem.mp3",
+    cover: "images/big-bowl-of-not-my-problem.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+Rise and shine, im ready to roll
+But Everyone else is in crisis mode
+Group chat blowing up my phone
+Somebody’s drama, not my own
+Boss wants answers, “ASAP”
+But WiFi’s down, no chance of that
+Coworker talking, going on absurd
+I just nod along, didn’t hear a word
+
+[Chorus]
+
+You want me stressing, losing sleep
+Drowning in it way too deep
+But I just smile, sip my drink
+Let you spiral, let you overthink
+You say the sky is falling down
+You say the world is spinning ‘round
+You can keep your issues, I don’t want ‘em
+That’s a big bowl of not my problem
+
+[Verse 2]
+
+Friend calls me up to console,
+Says his boss is bein’ an a-hole
+Another crying ‘bout her ex,
+Same old story, same old text
+Breaking news and trending feeds
+Everybody’s got their own needs
+But it’s not my job, you deal with it
+I’m not diving into your bull shhhhhhhh
+
+[Chorus]
+
+You want me stressing, losing sleep
+Drowning in it way too deep
+But I just smile, sip my drink
+Let you spiral, let you overthink
+You say the sky is falling down
+You say the world is spinning ‘round
+You can keep your issues, I don’t want ‘em
+That’s a big bowl of not my problem
+Now I let it roll right by
+Wave goodbye and don’t ask why
+
+[Chorus]
+
+You want me stressing, losing sleep
+Drowning in it way too deep
+But I just smile, sip my drink
+Let you spiral, let you overthink
+You say the sky is falling down
+You say the world is spinning ‘round
+You can keep your issues, I don’t want ‘em
+That’s a big bowl of not my problem
+`
+  },
+  {
+    title: "By Design",
+    genre: "Retro pop",
+    audio: "audio/by-design.mp3",
+    cover: "images/by-design.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+Growing up, I was loud and bright
+In a world that played it way too quiet
+Other kids tried to blend right in
+Not me, I turned it up to ten
+Mama said “go steal the show”
+Daddy said “let the whole world know”
+Knew from the start I was brave and bold
+Never gonna play it safe, won’t be controlled
+
+[Chorus]
+
+Click-clack rhythm on a checkered floor
+Jukebox jumping, gimme more more more
+Got that swing in the way I move
+Little bit wild with a lot to prove
+If you wanted simple, I’m not your kind
+I’m the whole damn show every time
+Too much lip gloss, too much shine
+If I’m extra, baby that’s by design
+
+[Verse 2]
+
+Walk in late, all eyes on me
+Little bit of a scene, naturally
+Whispers flying but I don’t care
+I can feel ‘em all stop and stare
+Now I move like I own the room
+Same bright spark, same loud boom
+People try hard but they can’t ignore
+My looks and rizz, got ‘em screaming encore
+
+[Chorus]
+
+Click-clack rhythm on a checkered floor
+Jukebox jumping, gimme more more more
+Got that swing in the way I move
+Little bit wild with a lot to prove
+If you wanted simple, I’m not your kind
+I’m the whole damn show every time
+Too much lip gloss, too much shine
+If I’m extra, baby that’s by design
+
+[Bridge]
+
+Yeah I know I’m a lot, that’s okay
+Confidence goes a long, long way
+I don’t shrink, i don’t apologize
+There’s enough room for us all to rise
+
+[Chorus]
+
+Click-clack rhythm on a checkered floor
+Jukebox jumping, gimme more more more
+Got that swing in the way I move
+Little bit wild with a lot to prove
+If you wanted simple, I’m not your kind
+I’m the whole damn show every time
+Too much lip gloss, too much shine
+If I’m extra, baby that’s by design
+`
+  },
+  {
+    title: "Dance with Me Tonight",
+    genre: "Dance-pop",
+    audio: "audio/dance-with-me-tonight.mp3",
+    cover: "images/dance-with-me-tonight.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+Every song was feeling loud
+People shouting through the crowd
+Friday night in overdrive
+City glowing after five
+Then you turned and looked at me
+Like a spark of electricity
+In a moment I could tell
+We were under some kind of spell
+
+[Chorus]
+
+Dance with me tonight
+Don’t let go, just hold me tight
+Feel the rhythm in your chest
+Like a heartbeat out of breath
+Dance with me tonight
+Eyes shining in the moonlight
+If this moment’s all we get
+Don’t let it end just yet
+
+[Verse 2]
+
+Now we’re laughing way too loud
+Spinning circles through the crowd
+Every song feels made for us
+Every touch electric hush
+Every beat pulls us along
+Like we’ve known this all along
+Like the music always knew
+I’d be standing here with you
+
+[Chorus]
+
+Dance with me tonight
+Don’t let go, just hold me tight
+Feel the rhythm in your chest
+Like a heartbeat out of breath
+Dance with me tonight
+Eyes shining in the moonlight
+If this moment’s all we get
+Don’t let it end just yet
+
+[Bridge]
+
+Lights are fading, music low
+But I don’t wanna let you go
+If this night is all we share
+Let’s pretend the world’s not there
+Just one more song, just one more spin
+Let the night begin again
+
+[Chorus]
+
+Dance with me tonight
+Don’t let go, just hold me tight
+Feel the rhythm in your chest
+Like a heartbeat out of breath
+Dance with me tonight
+Eyes shining in the moonlight
+If this moment’s all we get
+Don’t let it end just yet
+Dance with me tonight
+Dance with me tonight
+Dance with me tonight
+Dance with me tonight
+`
+  },
+  {
+    title: "Dear Autocorrect",
+    genre: "Comedy",
+    audio: "audio/dear-autocorrect.mp3",
+    cover: "images/dear-autocorrect.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+Used to live a calm and peaceful life
+No drama, no textin’ strife
+What I typed is what they would read
+Simple, easy, and guaranteed
+Then one day you showed up uninvited
+Actin’ like my words needed guidance
+correctin’ me like you know what’s best
+But you’re makin’ every message one huge mess
+
+[Chorus]
+
+My phone’s either dumb or trollin’ me
+Every changed text oughta be a felony
+Turnin’ a simple reply into full-blown confusion
+Stop switchin’ my words—that’s the easy solution
+Quit tryna act like you know me
+Cuz I know better than you how it’s supposed to be
+changin’ word after word now im outta luck
+Dear autocorrect — it’s never duck!
+
+[Verse 2]
+
+Now I’m single, unemployed
+My Reputation’s fully destroyed
+Lost some people I can’t replace
+Over words that I didn’t say
+I Try to fix it, try to explain
+But it just never lands the same
+All these bridges I built are burnin’ down
+While my cell pretends it’s so profound
+
+[Chorus]
+
+My phone’s either dumb or trollin’ me
+Every changed text oughta be a felony
+Turnin’ a simple reply into full-blown confusion
+Stop switchin’ my words—that’s the easy solution
+Quit tryna act like you know me
+Cuz I know better than you how it’s supposed to be
+changin’ word after word now im outta luck
+Dear autocorrect — it’s never duck!
+
+That I’m in control of what I type…
+But autocorrect still runs my life
+
+[Chorus]
+
+My phone’s either dumb or trollin’ me
+Every changed text oughta be a felony
+Turnin’ a simple reply into full-blown confusion
+Stop switchin’ my words—that’s the easy solution
+Quit tryna act like you know me
+Cuz I know better than you how it’s supposed to be
+changin’ word after word now im outta luck
+Dear autocorrect — it’s never duck!
+`
+  },
+  {
+    title: "Delusional Confidence",
+    genre: "Pop anthem",
+    audio: "audio/delusional-confidence.mp3",
+    cover: "images/delusional-confidence.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+Woke up lookin’ like I always do
+Same old mirror, same point of view
+Picked apart every little single thing
+Like it’s a flaw I’m supposed to change
+Like it’s a flaw I’m supposed to change
+Heard that voice in the back of my mind
+Sayin’, “don’t stand out, just fall in line”
+But something in me said, “not today”
+And for once, I didn’t push it away
+No glow-up, no big reveal
+But somehow it started to feel real
+Like maybe I don’t need permission
+To walk around with this kind of vision
+
+[Chorus]
+
+Walkin’ in like I own the room
+Feel the fearlessness begin to bloom
+Same old me but somethin’s new
+I finally like the point of view
+Talk a little louder, stand up straight
+Actin’ like I’m already great
+If it’s all in my head, I don’t need evidence
+Let’s just Call it delusional confidence!
+
+[Verse 2]
+
+Smilin’ at strangers, as I pass them by
+Give them a “hello”, don’t second guess why
+Holdin’ eye contact just a second longer
+Actin’ like I’ve never felt stronger
+Walk like everybody’s watchin’ me
+Like I’m exactly who I’m supposed to be
+And yeah, maybe it’s all pretend
+But if it works, I’m ridin’ it ‘til the end
+
+[Chorus]
+
+Walkin’ in like I own the room
+Feel the fearlessness begin to bloom
+Same old me but somethin’s new
+I finally like the point of view
+Talk a little louder, stand up straight
+Actin’ like I’m already great
+If it’s all in my head, I don’t need evidence
+Let’s just Call it delusional confidence!
+
+[Bridge]
+
+If this is wrong, don’t set me right
+I’ve wasted years in black and white
+Now everything’s in color and I don’t regret
+So I’m not givin’ this up just yet
+
+[Final Chorus]
+
+Walkin’ in like I own the room
+Feel the fearlessness begin to bloom
+Same old me but somethin’s new
+I finally like the point of view
+Talk a little louder, stand up straight
+Actin’ like I’m already great
+If it’s all in my head, I don’t need evidence
+Let’s just Call it delusional confidence!
+`
+  },
+  {
+    title: "Dream Big",
+    genre: "Tribal anthem",
+    audio: "audio/dream-big.mp3",
+    cover: "images/dream-big.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Intro]
+
+oh-oh, oh-oh
+
+[Verse 1]
+
+I was drawing tiny circles
+On a map that had no end
+Every step I kept it careful
+Never dared to leap the edge
+But a voice beneath the silence
+Kept reminding me somehow
+Every life that ever mattered
+Dreamed bigger than the now
+
+[Chorus]
+
+If you’re gonna dream
+Dream bigger than the sky
+If you’re gonna reach
+Reach where the stars reside
+A life this wide
+won’t wait for the small
+YOU GOTTA DREAM BIG
+IF YOU'RE GONNA LIVE AT ALL
+
+[Verse 2]
+
+I started chasing horizons
+Lines I’d never crossed before
+Every spark of courage shattered
+All the walls I built before
+Suddenly the sky felt wider
+Than the world I knew before
+Turns out dreams grow into futures
+When you dare to ask for more
+
+[Chorus]
+
+If you’re gonna dream
+Dream bigger than the sky
+If you’re gonna reach
+Reach where the stars reside
+A life this wide
+won’t wait for the small
+YOU GOTTA DREAM BIG
+IF YOU'RE GONNA LIVE AT ALL
+
+[Bridge]
+
+Every star was once a spark
+Every fire a fragile flame
+Every life that ever mattered
+Had a vision, staked its claim
+
+[Final Chorus]
+
+If you’re gonna dream
+Dream bigger than the sky
+If you’re gonna reach
+Reach where the stars reside
+A life this wide won’t
+wait for the small
+YOU GOTTA DREAM BIG
+IF YOU'RE GONNA LIVE AT ALL
+`
+  },
+  {
+    title: "Game, Set, Match",
+    genre: "Love song",
+    audio: "audio/game-set-match.mp3",
+    cover: "images/game-set-match.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+I was steady, I was sure
+Every day felt safe, simple and pure
+I had my rhythm, I had my pace
+Didn’t leave much room for open space
+Then you walked in, lit up the room
+Like something in my chest began to bloom
+Now my heart doesn’t beat the same
+Everything changed when you said my name
+
+[Chorus]
+
+Meet me on the court, heart on the line
+You serve it fast but I return every time
+Got love in tennis, and love in this game
+We rally all night, calling out each other’s name
+Topspin flying down the baseline
+You say “advantage,” and I say “you’re mine”
+One more kiss and that’s a wrap
+Because that’s game, that’s set, that’s match!
+
+[Verse 2]
+
+We let it grow, we let it breathe
+No rushing what we couldn’t see
+Late-night drives with nowhere planned
+Your fingers wrapped around my waiting hand
+It wasn’t loud, it wasn’t fast
+Just something built to really last
+And every day it felt more clear
+We’d built something real right here
+
+[Chorus]
+
+Meet me on the court, heart on the line
+You serve it fast but I return every time
+Got love in tennis, and love in this game
+We rally all night, calling out each other’s name
+Topspin flying down the baseline
+You say “advantage,” and I say “you’re mine”
+One more kiss and that’s a wrap
+Because that’s game, that’s set, that’s match!
+
+[Bridge]
+
+If everything else fades away
+And it’s just us at the end of the day
+No crowd, no noise, no games to play
+Just tangled up in what we say
+I don’t need perfect, I just need true
+A little chaos is fine with you
+If love’s a risk,  I’ll take that chance
+I’m all in — no second glance
+
+[Chorus]
+
+Meet me on the court, heart on the line
+You serve it fast but I return every time
+Got love in tennis, and love in this game
+We rally all night, calling out each other’s name
+Topspin flying down the baseline
+You say “advantage,” and I say “you’re mine”
+One more kiss and that’s a wrap
+Because that’s game, that’s set, that’s match!
+`
+  },
+  {
+    title: "Hot Mess",
+    genre: "Pop anthem",
+    audio: "audio/hot-mess.mp3",
+    cover: "",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Intro]
+
+Yeah… yeah…
+You already know who this is about
+
+[Verse 1]
+
+Walks in late like he owns the place
+Same old grin on a brand new face
+Says he’s changin’, got it all together
+Give it one night, he’s back to whatever
+Drinks in hand and a story to tell
+Half goes right, half goes to hell
+Swears this time he’s learned his lesson
+Next thing you know—same direction
+
+[Pre-Chorus]
+
+We say “slow down,” he says “I’m good”
+Does everything you said he shouldn’t
+But somehow it all works out
+Every time we count him out
+
+[Chorus]
+
+He’s a hot mess, yeah we all know
+Heart of gold in a one-man show
+Says the wrong thing, means it right
+Loses his mind every Friday night
+Falls apart but he bounces back
+Laughs it off like it’s all an act
+Yeah he’s wild, no regrets
+That’s my boy — the hot mess
+
+[Verse 2]
+
+Phone’s dead, but he’s still online
+Talkin’ big ‘bout a brand new life
+Texted someone he shouldn’t have
+Now he’s readin’ it back like “did I say that?”
+Buys the round with his last few bucks
+Says “I’m done” then doubles up
+Every plan’s just a shot in the dark
+But somehow he still hits his mark
+
+[Pre-Chorus]
+
+We say “don’t go,” he’s out the door
+Chasin’ somethin’ he’s chased before
+But you know when it all goes south
+He’ll be laughin’ it off out loud
+
+[Chorus]
+
+He’s a hot mess, yeah we all know
+Heart of gold in a one-man show
+Says the wrong thing, means it right
+Loses his mind every Friday night
+Falls apart but he bounces back
+Laughs it off like it’s all an act
+Yeah he’s wild, no regrets
+That’s my boy — the hot mess
+
+[Bridge]
+
+Yeah he crashes, yeah he burns
+Never quite gets what he deserves
+But if you need him, he’s first in line
+Even when he’s losin’ his mind
+A little broken, a little blessed
+Livin’ life with no safety net
+
+[Final Chorus]
+
+He’s a hot mess, yeah we all know
+Heart of gold in a one-man show
+Says the wrong thing, means it right
+Loses his mind every Friday night
+Falls apart but he bounces back
+Laughs it off like it’s all an act
+Yeah he’s wild, no regrets
+That’s my boy — the hot mess
+
+[Outro]
+
+Don’t fix him, don’t even try
+He’s the reason we’ve got stories every night
+`
+  },
+  {
+    title: "Hotter Than Your Ex",
+    genre: "Pop",
+    audio: "audio/hotter-than-your-ex.mp3",
+    cover: "",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+I don’t need your validation
+Built my own reputation
+Confidence looks best on me
+That’s the only recipe
+Pretty face and sharp reply
+Keep ‘em guessing, wondering why
+If you blink, you’ll miss your chance
+Stick with me your life enhanced
+
+[Chorus]
+
+He’s blowing up your phone again
+Wonderin’ where you’ve really been
+I don’t chase, i just attract
+That’s a simple little fact
+If he asks, just wish him best
+Boy, the choice is obvious.
+He’s your history, I’m your next
+Sorry I’m hotter than your ex
+Sorry I’m hotter than your ex
+
+[Verse 2]
+
+I’m the headline, not the rumor
+Little sweet with extra humor
+No comparison to make
+I’m the standard, raise the stakes
+Laugh too loud, dance too wild
+Never cared to play it mild
+Life’s a party, life’s a mess
+Im the one you can’t forget
+
+[Chorus]
+
+He’s blowing up your phone again
+Wonderin’ where you’ve really been
+I don’t chase, I just attract
+That’s a simple little fact
+If he asks, just wish him best
+Boy, the choice is obvious.
+He’s your history, I’m your next
+Sorry I’m hotter than your ex
+
+[Bridge]
+
+No competition, no disguise
+You made up your own mind
+I didn’t break what wasn’t right
+I’m just the reason you feel alive
+
+[Chorus]
+
+He’s blowing up your phone again
+Wonderin’ where you’ve really been
+I don’t chase, I just attract
+That’s a simple little fact
+If he asks, just wish him best
+Boy, the choice is obvious.
+He’s your history, I’m your next
+Sorry I’m hotter than your ex
+`
+  },
+  {
+    title: "Hotter Than Your Ex (Girl Group Version)",
+    genre: "Pop",
+    audio: "audio/hotter-than-your-ex-girl-group.mp3",
+    cover: "images/hotter-than-your-ex-girl-group.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+I don’t need your validation
+Built my own reputation
+Confidence looks best on me
+That’s the only recipe
+Pretty face and sharp reply
+Keep ‘em guessing, wondering why
+If you blink, you’ll miss your chance
+Stick with me your life enhanced
+
+[Chorus]
+
+she’s blowing up your phone again
+Wonder where you’ve really been
+I don’t chase, i just attract
+That’s a simple little fact
+If she asks, just wish her best
+Boy, the choice is obvious
+She’s your history, I’m  your next
+Sorry i’m hotter than your ex
+She’s your history, I’m  your next
+Sorry i’m hotter than your ex
+
+[Verse 2]
+
+I’m the headline, not the rumor
+Little sweet with extra humor
+No comparison to make
+I’m the standard, raise the stakes
+Laugh too loud, dance too wild
+Never cared to play it mild
+Life’s a party, life’s a mess
+Im the one you can’t forget
+
+[Chorus]
+
+she’s blowing up your phone again
+Wonder where you’ve really been
+I don’t chase, i just attract
+That’s a simple little fact
+If she asks, just wish her best
+Boy, the choice is obvious
+She’s your history, i’m your next
+Sorry i’m hotter than your ex
+Sorry i’m hotter than your ex
+Sorry i’m hotter than your ex
+
+[Bridge]
+
+No competition, no disguise
+You made up your own mind
+I didn’t break what wasn’t right
+I’m just the reason you feel alive
+
+[Chorus]
+
+she’s blowing up your phone again
+Wonder where you’ve really been
+I don’t chase, i just attract
+That’s a simple little fact
+If she asks, just wish her best
+Boy, the choice is obvious
+She’s your history, i’m your next
+Sorry i’m hotter than your ex
+`
+  },
+  {
+    title: "Little Wins",
+    genre: "Feel-good pop",
+    audio: "audio/little-wins.mp3",
+    cover: "images/little-wins.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+Woke up late, the room’s a mess
+Phone at two percent or less
+Burnt my toast and lost my sock
+Already racing ‘round the clock
+Missed the turn I always take
+Double back for my mistake
+I Take a breath, I let it be
+I always Find the good in front of me
+
+[Chorus]
+
+Discovered money in my jeans
+Dancing in between the scenes
+Singing wrong but feeling right
+Living room concert every single night
+Green traffic lights all the way back home
+Buzzing phone, knowing I’m not alone
+Life don’t need a grand design
+Little wins got me feeling divine
+
+[Verse 2]
+
+Walking out, the sky turns gray
+No umbrella, soaked halfway
+Jump inside, turn on the car
+Check engine light, won’t get far
+Dinner’s going, feeling good
+Then the power cuts, kills the mood
+I Shake it off, I let it be
+I always Find the good in front of me
+
+[Chorus]
+
+Discovered money in my jeans
+Dancing in between the scenes
+Singing wrong but feeling right
+Living room concert every single night
+Green traffic lights all the way back home
+Buzzing phone, knowing I’m not alone
+Life don’t need a grand design
+Little wins got me feeling divine
+
+[Bridge]
+
+Life will throw a twist or two
+Knock you off what you thought you knew
+But there’s one choice you get to make
+happiness - it’s yours to take
+
+[Chorus]
+
+Discovered money in my jeans
+Dancing in between the scenes
+Singing wrong but feeling right
+Living room concert every single night
+Green traffic lights all the way back home
+Buzzing phone, knowing I’m not alone
+Life don’t need a grand design
+Little wins got me feeling divine
+Feeling divine
+Oh yea
+Always divine
+Woo!
+Little wins got me feeling divine
+`
+  },
+  {
+    title: "Ride of My Life",
+    genre: "Pop",
+    audio: "audio/ride-of-my-life.mp3",
+    cover: "images/ride-of-my-life.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+First date but it don’t feel new
+Got that look like you always do
+Cotton candy and a reckless smile
+Said “trust me, I’ll make it worth your while”
+Fingers brush like a spark in the dark
+You pull me closer as we reach the start
+Operator waves, says “step inside”
+You lean in close—“you ready for this ride?”
+
+[Chorus]
+
+Strapped in tight, feel your hands on mine
+Hold on now as our worlds align
+Hearts start pounding, slow incline
+Higher and higher, taking our time
+Over the edge and we’re freefall bound
+Spinning, screaming as we come unwound
+What a rush, got me electrified
+My god that was - the ride of my life
+
+[Verse 2]
+
+Water gun game and you let me win
+Laugh it off with that reckless grin
+Skee-ball rolling, you run up the score
+Say “want that prize?”—but I want you more
+Up we go on the Ferris wheel
+Skyline glowing, it all feels real
+At the top and we both go still
+Like we’re waiting for the next big thrill
+
+[Chorus]
+
+Strapped in tight, feel your hands on mine
+Hold on now as our worlds align
+Hearts start pounding, slow incline
+Higher and higher, taking our time
+Over the edge and we’re freefall bound
+Spinning, screaming as we come unwound
+What a rush, got me electrified
+My god that was - the ride of my life
+
+[Bridge]
+
+No more noise, just you and me
+Caught up in the in-between
+Say the word and I won’t fight
+Looking for another wild ride tonight
+
+[Chorus]
+
+Strapped in tight, feel your hands on mine
+Hold on now as our worlds align
+Hearts start pounding, slow incline
+Higher and higher, taking our time
+Over the edge and we’re freefall bound
+Spinning, screaming as we come unwound
+What a rush, got me electrified
+My god that was - the ride of my life
+`
+  },
+  {
+    title: "This Could’ve Been an Email",
+    genre: "Comedy",
+    audio: "audio/this-couldve-been-an-email.mp3",
+    cover: "images/this-couldve-been-an-email.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Intro]
+
+“Hey everyone… thanks for hopping on…”
+“…we’ll just wait a couple minutes for others to join…”
+
+[Verse 1]
+
+9:03, we’re waiting to begin
+Monday morning, just logged in
+Calendar alert said “quick sync up”
+Don’t have enough coffee in my cup
+Again it’s  “just a high-level view”
+But I swear we’re drowning in déjà vu
+Every week we discuss the very same points
+I think you love the sound of your own voice
+
+[Pre-Chorus]
+
+“Let’s circle back” — yeah I knew it
+“Take this offline” — please don’t do it
+We talk in code, say nothing real
+Just spinning words like a Ferris wheel
+
+[Chorus]
+
+Thirty slides, still no decisions made
+You booked an hour just to get paid
+“Great thoughts, team” — we nod and smile
+I’ve been Dead inside for the longest while
+Next time just say what you mean
+Skip the fluff, and keep it clean
+All this talk and we still derail
+You know This could’ve been an email
+
+[Verse 2]
+
+“Any questions?” — no one speaks
+We all just stare at our tiny screens
+“I’ll take silence as a no”
+If this dont end soon i might lose control
+“Let’s align on next steps here”
+Been saying that line for the last year
+No decisions and no clear end
+Just got vibes and buzzwords again
+
+[Pre-Chorus]
+
+“Action items?” — kinda, maybe
+“Let’s regroup” — someone save me
+We built a maze, can’t find the exit
+Is this over yet? Time to 86 it
+
+[Chorus]
+
+Thirty slides, still no decisions made
+You booked an hour just to get paid
+“Great thoughts, team” — we nod and smile
+I’ve been Dead inside for the longest while
+Next time just say what you mean
+Skip the fluff, and keep it clean
+All this talk and we still derail
+You know This could’ve been an email
+
+[Bridge]
+
+If you’d just said what you need
+Two short lines, and we’d all be freed
+Instead we danced around the truth
+Got me Searching for answers like a sleuth
+
+[Final Chorus]
+
+Thirty slides, still no decisions made
+You booked an hour just to get paid
+“Great thoughts, team” — we nod and smile
+I’ve been Dead inside for the longest while
+Next time just say what you mean
+Skip the fluff, and keep it clean
+All this talk and we still derail
+You know This could’ve been an email
+
+[Outro]
+
+“…alright, I’ll give everyone five minutes back…”
 `
   }
 ];
