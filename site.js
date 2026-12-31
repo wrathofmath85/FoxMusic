@@ -5,7 +5,8 @@
   const PAUSE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg>';
   // The colors of the music staff, left to right. Each song gets the next one.
   const COLORS = ["#f0a04b", "#d9c14a", "#6cc777", "#4fb3d9", "#7d8cf0", "#b27ae0", "#e8776a"];
-  const playable = SONGS.filter(s => s.audio);
+  const shown = SONGS.filter(s => s.audio || s.suno);
+  const playable = shown.filter(s => s.audio);
   let queue = playable, current = null;
 
   function el(tag, props = {}, ...kids) {
@@ -47,21 +48,20 @@
     return a;
   }
 
-  SONGS.forEach((song, i) => {
+  shown.forEach((song, i) => {
     song.color = COLORS[i % COLORS.length];
     const disc = el("span", { className: "disc", innerHTML: PLAY });
     if (song.cover) {
       disc.classList.add("art");
       disc.style.backgroundImage = `url("${song.cover}")`;
     }
-    const note = song.audio ? song.genre : song.suno ? "Listen on Suno" : "Coming soon";
+    const note = song.audio ? song.genre : "Listen on Suno";
     const label = el("span", {}, el("b", { textContent: song.title }), el("small", { textContent: note }));
     let main;
     if (song.audio) {
       main = el("button", { className: "song", type: "button" }, disc, label);
       main.onclick = () => current === song ? toggle() : play(song);
-    } else if (song.suno) main = el("a", { className: "song", href: song.suno }, disc, label);
-    else main = el("div", { className: "song soon" }, disc, label);
+    } else main = el("a", { className: "song", href: song.suno }, disc, label);
 
     const item = el("li", {}, main);
     item.style.setProperty("--song", song.color);
@@ -117,7 +117,7 @@
   }
 
   function paint() {
-    SONGS.forEach(s => s.paint());
+    shown.forEach(s => s.paint());
     $("toggle").innerHTML = audio.paused ? PLAY : PAUSE;
     $("toggle").setAttribute("aria-label", audio.paused ? "Play" : "Pause");
   }
