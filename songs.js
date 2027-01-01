@@ -2249,6 +2249,7 @@ Used to live a calm and peaceful life
 No drama, no textin’ strife
 What I typed is what they would read
 Simple, easy, and guaranteed
+
 Then one day you showed up uninvited
 Actin’ like my words needed guidance
 correctin’ me like you know what’s best
@@ -2260,6 +2261,7 @@ My phone’s either dumb or trollin’ me
 Every changed text oughta be a felony
 Turnin’ a simple reply into full-blown confusion
 Stop switchin’ my words—that’s the easy solution
+
 Quit tryna act like you know me
 Cuz I know better than you how it’s supposed to be
 changin’ word after word now im outta luck
@@ -2271,6 +2273,7 @@ Now I’m single, unemployed
 My Reputation’s fully destroyed
 Lost some people I can’t replace
 Over words that I didn’t say
+
 I Try to fix it, try to explain
 But it just never lands the same
 All these bridges I built are burnin’ down
@@ -2282,6 +2285,7 @@ My phone’s either dumb or trollin’ me
 Every changed text oughta be a felony
 Turnin’ a simple reply into full-blown confusion
 Stop switchin’ my words—that’s the easy solution
+
 Quit tryna act like you know me
 Cuz I know better than you how it’s supposed to be
 changin’ word after word now im outta luck
@@ -2300,6 +2304,7 @@ My phone’s either dumb or trollin’ me
 Every changed text oughta be a felony
 Turnin’ a simple reply into full-blown confusion
 Stop switchin’ my words—that’s the easy solution
+
 Quit tryna act like you know me
 Cuz I know better than you how it’s supposed to be
 changin’ word after word now im outta luck
