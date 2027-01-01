@@ -3366,7 +3366,21 @@ You got this
     audio: "audio/you-too.mp3",
     cover: "images/you-too.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+You Too is a comedic pop anthem that explores the universally relatable experience of saying the wrong thing when our conversational autopilot takes over.
+
+The creative concept was to transform a seemingly insignificant social faux pas into an entertaining musical narrative. The song captures the awkwardness, immediate regret, and unnecessary overthinking that often follow an innocent verbal mistake.
+
+The lyrics incorporate recognizable everyday situations, including responding “you too” when someone tells us to enjoy our meal, have a nice flight, or even wishes us a happy birthday. These familiar interactions create a series of comedic moments that highlight the disconnect between what our brains intend to communicate and what actually comes out of our mouths.
+
+The recurring phrase “you too” serves as both the central musical hook and the recurring punchline. Its simplicity allows the humor to build through repetition, changing circumstances, and increasingly awkward social encounters.
+
+The musical direction emphasizes quirky, upbeat pop, combining conversational talk-singing, expressive female vocals, punchy percussion, bouncing basslines, bright synthesizers, and an explosive singalong chorus. Particular attention was given to comedic timing and vocal delivery to reinforce the embarrassment and absurdity of each interaction.
+
+Through human creative direction and generative AI collaboration, my goal was to create an infectious comedy song that transforms an ordinary human imperfection into a shared source of entertainment.
+
+Ultimately, You Too celebrates the ridiculousness of everyday social interactions and reminds listeners that sometimes the best response to an embarrassing moment is simply to laugh at ourselves.
+`,
     lyrics: `
 [Intro]
 
