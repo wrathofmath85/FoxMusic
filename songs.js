@@ -3359,5 +3359,104 @@ Good luck, buddy
 You got this
 …probably.
 `
+  },
+  {
+    title: "You Too",
+    genre: "Pop, comedy",
+    audio: "audio/you-too.mp3",
+    cover: "images/you-too.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Intro]
+
+There’s a moment…
+Right after you say it…
+Where you realize…
+You need to run away… fast
+
+[Verse 1]
+
+It’s automatic, it just slips out
+No time to think, no reroute
+You hear yourself and your stomach drops
+A huge faux pas, someone call the cops
+It’s not that deep—but it kinda is
+A tiny phrase turns into this
+A highlight reel you can’t undo
+Wishin and prayin for a redo
+
+[Pre-Chorus]
+
+Didn’t mean it, didn’t plan it
+Now I’m spiraling, can’t stand it
+They said something, I replied—
+Brain on autopilot, now I want to hide
+
+[Chorus]
+
+“Enjoy your meal” — you too
+“You have a nice flight” — you too
+“Happy birthday!” — yeah… you too
+Gonna disappear right on cue
+“Congrats on the baby” — you too
+“I’m sorry for your loss” — you too 😬
+“Good luck at your surgery” — you too
+Time to start life number two
+
+[Verse 2]
+
+Replay it ten times on the drive back home
+Staring blankly at my iphone
+Could’ve just said “thanks,” would’ve been fine
+Now I’m questioning my entire design
+They say one thing, and I just mirror it
+My Social instincts are counterfeit
+It’s a reflex I can’t fight
+More self control and ill be alright
+
+[Pre-Chorus]
+
+Didn’t mean it, didn’t plan it
+Now I’m spiraling, can’t stand it
+They said something, I replied—
+Brain on autopilot, now I want to hide
+
+[Chorus]
+
+“Enjoy your meal” — you too
+“You have a nice flight” — you too
+“Happy birthday!” — yeah… you too
+Gonna disappear right on cue
+“Congrats on the baby” — you too
+“I’m sorry for your loss” — you too 😬
+“Good luck at your surgery” — you too
+Time to start life number two
+
+[Bridge]
+
+My friend just smirked, didn’t say a word
+But I could tell by the look I was thoroughly heard
+He’s bringing this up every chance he gets
+I’ll never outlive it—he won’t forget
+
+[Final Chorus]
+
+“Enjoy your meal” — you too
+“You have a nice flight” — you too
+“Happy birthday!” — yeah… you too
+Gonna disappear right on cue
+“Congrats on the baby” — you too
+“I’m sorry for your loss” — you too 😬
+“Good luck at your surgery” — you too
+Time to start life number two
+
+[Outro]
+
+…“have a nice flight”
+“…you too”
+….
+(Sobbing)
+`
   }
 ];
