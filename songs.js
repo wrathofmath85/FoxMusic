@@ -518,6 +518,7 @@ learned early how to disappear
 Laugh it off, pretend I didn’t hear
 But Every whisper, every stare
 wishing I’d vanish into thin air
+
 Tried to fit inside the shape they drew
 Bending every edge to make it through
 But the deeper I played the part
@@ -529,6 +530,7 @@ Turn the lights up, and let them see
 All the things they said I’d never be
 Every voice that tried to shut me down
 Just became my battle sound
+
 But the truth is getting hard to hide
 And it’s louder every single time
 I don’t need their eyes to see —
@@ -540,6 +542,7 @@ There were nights I almost walked away
 Thought the fight was more than I could take
 Every dream felt like a distant star
 Shining somewhere way too far
+
 But the spark I tried to leave behind
 Kept returning every single time
 Every new step I take begins to prove
@@ -551,6 +554,7 @@ Turn the lights up, and let them see
 All the things they said I’d never be
 Every voice that tried to shut me down
 Just became my battle sound
+
 But the truth is getting hard to hide
 And it’s louder every single time
 I don’t need their eyes to see —
@@ -576,6 +580,7 @@ Turn the lights up, and let them see
 All the things they said I’d never be
 Every voice that tried to shut me down
 Just became my battle sound
+
 But the truth is getting hard to hide
 And it’s louder every single time
 I don’t need their eyes to see —
