@@ -1,7 +1,9 @@
 // ─────────────────────────────────────────────────────────────
 // THIS IS THE ONLY FILE YOU NEED TO EDIT.
 // To add a song, copy one whole { ... }, block and change it.
-// Songs appear in this order. A song stays off the site until it has
+// The site sorts songs A to Z by itself, so the order here does not matter.
+// The genre buttons look for these words in "genre": pop, comedy, rock (or punk),
+// dance, anthem, country, holiday. A song can match more than one.
 // audio (or a Suno link). Anything else left empty is just hidden.
 // Keep the backticks ` ` around inspiration and lyrics: they allow line breaks.
 // In lyrics, lines in [brackets] become small headings.
@@ -2526,7 +2528,7 @@ IF YOU'RE GONNA LIVE AT ALL
   },
   {
     title: "Game, Set, Match",
-    genre: "Love song",
+    genre: "Romantic pop",
     audio: "audio/game-set-match.mp3",
     cover: "images/game-set-match.jpg",
     suno: "",

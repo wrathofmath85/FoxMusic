@@ -5,8 +5,10 @@
   const PAUSE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg>';
   // The colors of the music staff, left to right. Each song gets the next one.
   const COLORS = ["#f0a04b", "#d9c14a", "#6cc777", "#4fb3d9", "#7d8cf0", "#b27ae0", "#e8776a"];
-  const shown = SONGS.filter(s => s.audio || s.suno);
-  const playable = shown.filter(s => s.audio);
+  const shown = SONGS.filter(s => s.audio || s.suno)
+    .sort((a, b) => a.title.localeCompare(b.title, "en", { numeric: true }));
+  const GENRES = { Pop: /pop\b(?!-punk)/i, Comedy: /comedy/i, Rock: /rock|punk/i, Dance: /dance/i, Anthems: /anthem/i, Country: /country/i, Holiday: /holiday/i };
+  let playable = shown.filter(s => s.audio);
   let queue = playable, current = null;
 
   function el(tag, props = {}, ...kids) {
@@ -60,7 +62,11 @@
     let main;
     if (song.audio) {
       main = el("button", { className: "song", type: "button" }, disc, label);
-      main.onclick = () => current === song ? toggle() : play(song);
+      main.onclick = () => {
+        if (current === song) return toggle();
+        queue = playable;
+        play(song);
+      };
     } else main = el("a", { className: "song", href: song.suno }, disc, label);
 
     const item = el("li", {}, main);
@@ -101,8 +107,23 @@
       item.classList.toggle("on", on);
       disc.innerHTML = on && !audio.paused ? PAUSE : PLAY;
     };
+    song.item = item;
     $("songs").append(item);
   });
+
+  // Genre buttons. Play all and Shuffle use whatever is showing.
+  function filter(name) {
+    const match = s => name === "All" || GENRES[name].test(s.genre);
+    shown.forEach(s => { s.item.hidden = !match(s); });
+    playable = shown.filter(s => s.audio && match(s));
+    $("genres").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.textContent === name)));
+  }
+  ["All", ...Object.keys(GENRES).filter(g => shown.some(s => GENRES[g].test(s.genre)))].forEach(name => {
+    const b = el("button", { type: "button", textContent: name });
+    b.onclick = () => filter(name);
+    $("genres").append(b);
+  });
+  filter("All");
 
   $("actions").hidden = !playable.length;
   $("all").onclick = () => { queue = playable; play(queue[0]); };

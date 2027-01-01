@@ -24,7 +24,11 @@ header p{color:var(--soft);margin:.5rem 0 0}
 .btn{min-height:3rem;padding:0 1.625rem;border-radius:3rem;font-weight:600;box-shadow:inset 0 0 0 1.5px #5b524a}
 .btn.main{background:var(--amber);color:#1a0e02;box-shadow:none}
 
-ol{list-style:none;margin:2.5rem 0 0;padding:0}
+.genres{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:2.25rem}
+.genres button{min-height:2.75rem;padding:0 1rem;border-radius:2.75rem;color:var(--soft);box-shadow:inset 0 0 0 1px #4a423b}
+.genres [aria-pressed=true]{background:var(--text);color:#000;font-weight:600;box-shadow:none}
+
+ol{list-style:none;margin:1.25rem 0 0;padding:0}
 li{border-bottom:1px solid var(--line)}
 .song{width:100%;display:flex;align-items:center;gap:1rem;text-align:left;padding:.875rem 0;text-decoration:none;color:inherit}
 .disc{flex:none;width:3.75rem;height:3.75rem;border-radius:50%;display:grid;place-items:center;color:var(--song);box-shadow:inset 0 0 0 2px var(--song)}
