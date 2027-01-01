@@ -1708,6 +1708,7 @@ You don’t have to wear a cape
 You don’t have to know what to say
 Sometimes all it really takes
 Is refusing to walk away
+
 When the loud drown out the weak
 When the silence feels too strong
 One voice saying “I’m with you”
@@ -1730,6 +1731,7 @@ Maybe we’ll be called naïve
 Maybe they’ll just roll their eyes
 Maybe standing in the fire
 Is the only way love survives
+
 The world is changed by ordinary hands
 Choosing not to let go
 Lighting someone else’s path
