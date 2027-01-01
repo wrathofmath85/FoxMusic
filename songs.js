@@ -1051,6 +1051,7 @@ Headlines written days before
 Counting me out at the core
 Comment threads and highlight reels
 Breaking down what pressure feels
+
 They dissect my every move
 Chart my losses, doubt my groove
 Waiting for that fragile sign
@@ -1062,6 +1063,7 @@ You tried to live inside my head
 Fed me doubt in what you said
 Called me close but not enough
 Betting the weight would be too much
+
 But I breathe slow, and let it pass
 Steel don’t bend, it’s built to last
 Now I’m spreading my wings, ready for flight —
@@ -1077,6 +1079,7 @@ Heartbeat trying to race ahead
 Old mistakes replay instead
 Ghosts of moments lost before
 Knocking softly at the door
+
 Hands feel heavy for a breath
 Mind goes searching right to left
 But I anchor in the now
@@ -1088,6 +1091,7 @@ You tried to live inside my head
 Fed me doubt in what you said
 Called me close but not enough
 Betting the weight would be too much
+
 But I breathe slow, and let it pass
 Steel don’t bend, it’s built to last
 Now I’m spreading my wings, ready for flight —
@@ -1103,6 +1107,7 @@ The noise fades into air
 Like it was never really there
 Heartbeat steady, crystal clear
 Pressure doesn’t live in fear
+
 This is what I trained to face
 Not to run, but hold my place
 What once felt heavy in my chest
@@ -1114,6 +1119,7 @@ You tried to live inside my head
 Fed me doubt in what you said
 Called me close but not enough
 Betting the weight would be too much
+
 But I breathe slow, and let it pass
 Steel don’t bend, it’s built to last
 Now I’m spreading my wings, ready for flight —
