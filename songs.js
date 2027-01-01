@@ -26,18 +26,13 @@ Through human creative direction and generative AI collaboration, the goal was t
 Life is too short for ordinary. Make it weird.
 `,
     lyrics: `
-[Intro]
-
-MAKE! IT! WEIRD!
-
-(Hey! Hey!) Make it weird!
-
 [Verse 1]
 
 I spent too many Friday nights
 Trying to get the whole thing right
 Said the right words, wore the right clothes
 Stayed inside the lines somebody else chose
+
 But nobody remembers safe
 Nobody tells those stories anyway
 So if they’re gonna talk when I disappear
@@ -62,20 +57,27 @@ We’re only here for a couple of years
 So raise your glass and face your fears
 If they’re gonna stare, give ‘em something to see
 Life’s too short for ordinary
-(Hey! Hey!) Make it weird!
-(Hey! Hey!) Make it weird!
-MAKE! IT! WEIRD!
+
+[Post-Chorus]
 
 (Hey! Hey!) Make it weird!
+(Hey! Hey!) Make it weird!
+If you’re gonna be here—
+MAKE IT WEIRD!
 
-So kiss somebody
-Call your mother
-Wear the sequins
-Love each other
-Take the picture
-Buy the ticket
-If your heart says go
-Go with it!
+[Verse 2]
+
+Order dessert before your meal
+Tell somebody how you really feel
+Take that trip, dye your hair
+Sing the wrong words like you just don’t care
+
+Quit saving everything for someday
+Someday’s got a habit of slipping away
+You don’t need anybody’s permission
+Turn your life into a bad decision—
+
+(A really, really good bad decision!)
 
 [Pre-Chorus]
 
@@ -121,16 +123,24 @@ Dance barefoot in your neighbor’s yard
 MAKE IT WEIRD!
 Let ‘em roll their eyes
 We’re not getting out of here alive!
+
 We’re only here for a couple of years
 So love too much and lose your fears
 If they’re gonna stare, give ‘em something to see
 Life’s too short for ordinary
+
 MAKE IT LOUD!
 MAKE IT YOURS!
 MAKE A MESS THEY CAN’T IGNORE!
 There’s a million ways to disappear—
 But while you’re here…
+
 MAKE! IT! WEIRD!
+
+[Outro]
+
+(Hey! Hey!) Make it weird!
+(Hey! Hey!) Make it weird!
 `
   },
   {
@@ -400,7 +410,17 @@ You made a choice—and I got betrayed
     audio: "audio/thunder.mp3",
     cover: "images/thunder.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Thunder explores the transformation of pain, uncertainty, and personal loss into resilience and inner strength. Rather than presenting adversity as something to escape, the song embraces the idea that our most difficult experiences can become part of the strength that defines us.
+
+The second verse was inspired by the loss of my mother. The imagery of flowers on a casket and a world that continues moving despite an immeasurable personal loss captures the disorienting reality of grief. This deeply personal moment grounds the song’s broader message in genuine human experience.
+
+The central hook, “I didn’t run from the storm — I became the thunder,” represents a transformation from vulnerability to empowerment. The song does not suggest that pain disappears, but rather that strength can emerge alongside it.
+
+The cinematic musical direction reinforces this emotional journey through restrained verses, soaring melodies, thunderous percussion, and an explosive stadium-style chorus. The contrast between intimate storytelling and powerful musical expression reflects the transition from grief and uncertainty toward determination and resilience.
+
+Through human creative direction and generative AI collaboration, my goal was to create an anthem for anyone navigating life’s most difficult moments, reminding listeners that moving forward does not require forgetting what we have lost.
+`,
     lyrics: `
 [Verse 1]
 
