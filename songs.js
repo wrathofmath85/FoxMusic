@@ -1199,6 +1199,7 @@ Constellations spelling who we are
 With comets blazing from afar
 The whole universe knew from the start
 We were Written in the stars
+
 Written in the stars
 `
   },
