@@ -1921,18 +1921,20 @@ He walked onto court number three about a quarter after nine,
 Broad shoulders, backwards cap, and a forehand down the line.
 I figured I could take him, I’d been winning all week long,
 Then he fired one right past me and I knew that I was wrong.
+
 He gave me that little smile, said, “You ready for some more?”
 I said, “Baby, keep ’em coming,” as he bounced the ball four-four.
 He tossed it high, I watched him swing, forgot what I should do—
 And somewhere ’tween the baseline and net,
 I fell in love at deuce.
 
-[Chorus – increasingly rapid delivery]
+[Chorus]
 
 Love-fifteen, fifteen-all, thirty-fifteen, forty,
 He’s runnin’ me from side to side and lookin’ mighty sporty.
 Forty-thirty, deuce again, advantage, back to even,
 Every time I think I’ve got him beat he gives me one more reason.
+
 Forehand-backhand-crosscourt, baseline, serve-and-smash,
 Drop-shot-lob-and-volley, better move your ass!
 Game-set-match, catch my breath, but here’s the funny part—
@@ -1944,18 +1946,20 @@ Well I chased down every drop shot, nearly dove into the fence,
 He said, “You always try this hard?” I said, “Only ever since
 You showed up here this morning and started kickin’ my behind,”
 He laughed and said, “Keep talking, boy, you’re running out of time.”
+
 Now the scoreboard says seven five and sun is sinking low,
 My legs are getting shaky but I ain’t about to go.
 He leaned across the net and said, “You want another set?”
 I said, “Best of three, best of five—
 Hell, I ain’t finished yet!”
 
-[Chorus – faster]
+[Chorus]
 
 Love-fifteen-thirty-forty-deuce-advantage-in,
 Advantage-out-deuce-number-two, here we go again!
 One-two-three-four-five-six-seven, change the side,
 He’s got me chasing every ball and swallowing my pride!
+
 Forehand-backhand-crosscourt, down-the-line and fast,
 Serve-and-volley, lob-and-smash, he’s got me running laps.
 Game-set-match, outta breath and I’m fallin’ fast,
@@ -1969,12 +1973,13 @@ He laughed and hit an ace so hard I barely saw it pass,
 I said, “Do that one more time—
 And I will kick your ass.”
 
-[Final Chorus – auctioneer-fast]
+[Final Chorus]
 
 Love-fifteen, fifteen-all, thirty-fifteen, forty,
 He’s runnin’ me from side to side and lookin’ mighty sporty.
 Forty-thirty, deuce again, advantage, back to even,
 Every time I think I’ve got him beat he gives me one more reason.
+
 Forehand-backhand-crosscourt, baseline, serve-and-smash,
 Drop-shot-lob-and-volley, better move your ass!
 Game-set-match, catch my breath, but here’s the funny part—
