@@ -3462,6 +3462,7 @@ It’s automatic, it just slips out
 No time to think, no reroute
 You hear yourself and your stomach drops
 A huge faux pas, someone call the cops
+
 It’s not that deep—but it kinda is
 A tiny phrase turns into this
 A highlight reel you can’t undo
@@ -3480,6 +3481,7 @@ Brain on autopilot, now I want to hide
 “You have a nice flight” — you too
 “Happy birthday!” — yeah… you too
 Gonna disappear right on cue
+
 “Congrats on the baby” — you too
 “I’m sorry for your loss” — you too 😬
 “Good luck at your surgery” — you too
@@ -3491,6 +3493,7 @@ Replay it ten times on the drive back home
 Staring blankly at my iphone
 Could’ve just said “thanks,” would’ve been fine
 Now I’m questioning my entire design
+
 They say one thing, and I just mirror it
 My Social instincts are counterfeit
 It’s a reflex I can’t fight
@@ -3509,6 +3512,7 @@ Brain on autopilot, now I want to hide
 “You have a nice flight” — you too
 “Happy birthday!” — yeah… you too
 Gonna disappear right on cue
+
 “Congrats on the baby” — you too
 “I’m sorry for your loss” — you too 😬
 “Good luck at your surgery” — you too
@@ -3527,6 +3531,7 @@ I’ll never outlive it—he won’t forget
 “You have a nice flight” — you too
 “Happy birthday!” — yeah… you too
 Gonna disappear right on cue
+
 “Congrats on the baby” — you too
 “I’m sorry for your loss” — you too 😬
 “Good luck at your surgery” — you too
