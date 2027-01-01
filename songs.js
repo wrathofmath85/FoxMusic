@@ -494,8 +494,8 @@ Thunder
   {
     title: "Who I’m Meant to Be",
     genre: "Pop anthem",
-    audio: "",
-    cover: "",
+    audio: "audio/who-im-meant-to-be.mp3",
+    cover: "images/who-im-meant-to-be.jpg",
     suno: "",
     inspiration: `
 Who I’m Meant to Be explores the journey from insecurity and self-doubt to confidence, authenticity, and self-acceptance. The song reflects the emotional experience of hiding parts of ourselves out of fear of judgment and ultimately discovering the freedom that comes from embracing who we are.
@@ -508,7 +508,76 @@ A particularly important creative decision was the use of an intimate a cappella
 
 Through human creative direction and generative AI collaboration, my goal was to create an uplifting anthem that encourages listeners to celebrate their individuality, recognize their resilience, and embrace the person they have always been capable of becoming.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+learned early how to disappear
+Laugh it off, pretend I didn’t hear
+But Every whisper, every stare
+wishing I’d vanish into thin air
+Tried to fit inside the shape they drew
+Bending every edge to make it through
+But the deeper I played the part
+The louder something pulled at my heart.
+
+[Chorus]
+
+Turn the lights up, and let them see
+All the things they said I’d never be
+Every voice that tried to shut me down
+Just became my battle sound
+But the truth is getting hard to hide
+And it’s louder every single time
+I don’t need their eyes to see —
+This is who I’m meant to be.
+
+[Verse 2]
+
+There were nights I almost walked away
+Thought the fight was more than I could take
+Every dream felt like a distant star
+Shining somewhere way too far
+But the spark I tried to leave behind
+Kept returning every single time
+Every new step I take begins to prove
+I was stronger than I ever even knew.
+
+[Chorus]
+
+Turn the lights up, and let them see
+All the things they said I’d never be
+Every voice that tried to shut me down
+Just became my battle sound
+But the truth is getting hard to hide
+And it’s louder every single time
+I don’t need their eyes to see —
+This is who I’m meant to be.
+
+[Bridge]
+
+For every night I tried to change
+Every mirror filled with shame
+Every voice that said I’d never shine
+And I survived them every time.
+
+[A Cappella Chorus]
+
+Turn the lights up, and let them see
+All the things they said I’d never be
+Every voice that tried to shut me down
+Just became my battle sound
+
+[Final Chorus]
+
+Turn the lights up, and let them see
+All the things they said I’d never be
+Every voice that tried to shut me down
+Just became my battle sound
+But the truth is getting hard to hide
+And it’s louder every single time
+I don’t need their eyes to see —
+This is who I’m meant to be.
+`
   },
   {
     title: "Freud Me Once, Freud Me Twice",
@@ -1017,8 +1086,8 @@ I soar!
   {
     title: "Written in the Stars",
     genre: "Romantic pop",
-    audio: "",
-    cover: "",
+    audio: "audio/written-in-the-stars.mp3",
+    cover: "images/written-in-the-stars.jpg",
     suno: "",
     inspiration: `
 Written in the Stars explores the romantic possibility that seemingly random encounters may be part of a greater destiny. The song transforms an ordinary first meeting into an extraordinary moment that changes the course of two people’s lives.
@@ -1031,7 +1100,74 @@ The musical direction reinforces this contrast through intimate verses, atmosphe
 
 Through human creative direction and generative AI collaboration, my goal was to create a timeless romantic pop anthem that captures the wonder of unexpected connection and the extraordinary significance that ordinary moments can hold.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+Our first hello there in the park
+By the fountains and the trees
+Talking like we’d known each other
+Long before that evening breeze
+Every step just felt so easy
+Every word just felt so right
+Like the world had slowed around us
+On that warm and quiet night
+
+[Chorus]
+
+Shooting lights across the sky
+Gravity pulling you to my side
+Every planet falling in line
+Like the orbit of your heart and mine
+Constellations spelling who we are
+With comets blazing from afar
+The whole universe knew from the start
+We were Written in the stars
+
+[Verse 2]
+
+We kept walking past the streetlights
+Past the last train heading home
+Neither one of us was ready
+For the night to end alone
+Every story felt familiar
+Every laugh just felt so true
+Somewhere in the quiet hours
+I was falling into you
+
+[Chorus]
+
+Shooting lights across the sky
+Gravity pulling you to my side
+Every planet falling in line
+Like the orbit of your heart and mine
+Constellations spelling who we are
+With comets blazing from afar
+The whole universe knew from the start
+We were Written in the stars
+
+[Bridge]
+
+Funny how a single moment
+Can change everything you know
+One small hello in the summer
+Turned into this road we chose
+Every step that came between us
+Every mile that led us far
+Started with that night together
+That we’ll remember forever
+
+[Final Chorus]
+
+Shooting lights across the sky
+Gravity pulling you to my side
+Every planet falling in line
+Like the orbit of your heart and mine
+Constellations spelling who we are
+With comets blazing from afar
+The whole universe knew from the start
+We were Written in the stars
+Written in the stars
+`
   },
   {
     title: "Out of My Mind",
