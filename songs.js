@@ -2340,10 +2340,12 @@ Same old mirror, same point of view
 Picked apart every little single thing
 Like it’s a flaw I’m supposed to change
 Like it’s a flaw I’m supposed to change
+
 Heard that voice in the back of my mind
 Sayin’, “don’t stand out, just fall in line”
 But something in me said, “not today”
 And for once, I didn’t push it away
+
 No glow-up, no big reveal
 But somehow it started to feel real
 Like maybe I don’t need permission
@@ -2355,6 +2357,7 @@ Walkin’ in like I own the room
 Feel the fearlessness begin to bloom
 Same old me but somethin’s new
 I finally like the point of view
+
 Talk a little louder, stand up straight
 Actin’ like I’m already great
 If it’s all in my head, I don’t need evidence
@@ -2366,6 +2369,7 @@ Smilin’ at strangers, as I pass them by
 Give them a “hello”, don’t second guess why
 Holdin’ eye contact just a second longer
 Actin’ like I’ve never felt stronger
+
 Walk like everybody’s watchin’ me
 Like I’m exactly who I’m supposed to be
 And yeah, maybe it’s all pretend
@@ -2377,6 +2381,7 @@ Walkin’ in like I own the room
 Feel the fearlessness begin to bloom
 Same old me but somethin’s new
 I finally like the point of view
+
 Talk a little louder, stand up straight
 Actin’ like I’m already great
 If it’s all in my head, I don’t need evidence
@@ -2395,6 +2400,7 @@ Walkin’ in like I own the room
 Feel the fearlessness begin to bloom
 Same old me but somethin’s new
 I finally like the point of view
+
 Talk a little louder, stand up straight
 Actin’ like I’m already great
 If it’s all in my head, I don’t need evidence
