@@ -1312,6 +1312,7 @@ I spent too long with my hand on the brake
 Making myself small for somebody’s sake
 Reading every room, trying not to offend
 Bending so far I forgot where I end
+
 I kept my thunder locked under my tongue
 Saved all the living for when I’d become
 Somebody worthy, somebody sure
@@ -1334,6 +1335,7 @@ Let ’em talk, let ’em wonder
 Let ’em say I’ve gone too far
 I spent too many years forgetting
 Who the hell I really am
+
 So turn it up, I’m ready
 I’ve got nothing left to prove
 This life ain’t an audition
@@ -1349,6 +1351,7 @@ I used to count every bridge I could burn
 Now I count every lesson I learned
 Some people love you when you play their part
 Then disappear when you follow your heart
+
 Well, I can’t control who stays or goes
 Can’t make a garden from somebody’s stones
 But I can choose what I carry ahead
@@ -1371,6 +1374,7 @@ Let ’em talk, let ’em wonder
 Let ’em say I’ve gone too far
 I spent too many years forgetting
 Who the hell I really am
+
 So turn it up, I’m ready
 I’ve got nothing left to prove
 This life ain’t an audition
@@ -1386,6 +1390,7 @@ Maybe I’ll get it wrong
 Maybe I’ll lose my way
 Maybe the plans I make tonight
 Won’t make it through the day
+
 But I’d rather chase a thousand roads
 And know that I was free
 Than spend another goddamn year
@@ -1406,6 +1411,7 @@ Let ’em talk, let ’em wonder
 Let ’em say I’ve gone too far
 I didn’t fight this hard to get here
 Just to hide the battle scars
+
 So turn it up, I’m ready
 Let the whole world hear the truth
 This life ain’t an audition
@@ -1413,6 +1419,7 @@ And I’ve got nothing left to prove
 No permission needed
 No approval anymore
 If this is what it feels like living—
+
 What the hell was I waiting for?
 
 [Outro]
@@ -1420,6 +1427,7 @@ What the hell was I waiting for?
 No permission
 No permission
 No permission needed anymore
+
 What was I waiting for?
 `
   },
