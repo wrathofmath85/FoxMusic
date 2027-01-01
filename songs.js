@@ -930,6 +930,7 @@ There’s music leaking through apartment walls
 Neighbors laughing down the hall
 Friend says “Come on, don’t stay in tonight”
 I’m halfway dressed and half in doubt
+
 Mirror asking who I’ll be
 The one who stays or the one who leaves
 Didn’t feel like destiny at the time
@@ -941,6 +942,7 @@ One small decision in the blink of an eye
 A different road under a different sky
 Five quiet seconds no one sees
 Changing the branches of a thousand trees
+
 Different house and a different view
 Different person loving you
 All the lives that could have been
@@ -952,6 +954,7 @@ I went out and met a boy
 Laughing in the corner booth
 One First date turned to five years more
 And a little house with a yellow roof
+
 Pictures hanging in the hall
 Dogs running through the yard
 Funny how a Friday night
@@ -963,6 +966,7 @@ One small decision in the blink of an eye
 A different road under a different sky
 Five quiet seconds no one sees
 Changing the branches of a thousand trees
+
 Different house and a different view
 Different person loving you
 All the lives that could have been
@@ -974,6 +978,7 @@ But I could’ve stayed and locked the door
 Worked on my craft throughout the night
 Found a breakthrough in the silence
 Put my name into the spotlight
+
 Now it’s flights to different cities
 Views I never thought I’d see
 Funny how a Friday night
@@ -984,15 +989,15 @@ Different person loving you
 Every life we ever live
 Begins with one small decision
 
+[Bridge]
+
 Every life is built this way
 Tiny turns we never weigh
-
 Moments slipping through our hands
 Before we understand
 
 Every love and every loss
 Every bridge we never cross
-
 All of it begins somewhere
 With a choice made unaware
 
@@ -1002,6 +1007,7 @@ One small decision in the blink of an eye
 A different road under a different sky
 Five quiet seconds no one sees
 Changing the branches of a thousand trees
+
 Different house and a different view
 Different person loving you
 Every life we ever live
