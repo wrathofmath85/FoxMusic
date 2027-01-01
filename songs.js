@@ -2447,6 +2447,7 @@ I was drawing tiny circles
 On a map that had no end
 Every step I kept it careful
 Never dared to leap the edge
+
 But a voice beneath the silence
 Kept reminding me somehow
 Every life that ever mattered
@@ -2469,6 +2470,7 @@ I started chasing horizons
 Lines I’d never crossed before
 Every spark of courage shattered
 All the walls I built before
+
 Suddenly the sky felt wider
 Than the world I knew before
 Turns out dreams grow into futures
