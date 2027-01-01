@@ -3289,6 +3289,7 @@ I got twelve bucks left and I’m buying the round
 Got work at eight, but I’m not slowing down
 My phone’s on three, my gas light’s on
 Those both sound like problems for later on
+
 I should go home, I should call it a night
 I should probably make one good choice in my life
 But somebody said, “You wanna stay?”
@@ -3310,6 +3311,7 @@ He can figure out why
 There’s a charge on my card
 And a cone in my yard
 And my left shoe’s nowhere to be found
+
 Yeah, tomorrow me can solve ’em
 I’m busy screwing up right now
 
@@ -3319,6 +3321,7 @@ Bought concert tickets in another state
 Non-refundable—cool, that’s great
 Texted my ex just a question mark
 At two-oh-six in the morning—smart
+
 Signed up for something, don’t know what
 There’s a confirmation email, so good luck
 I’ve got absolutely no regrets
@@ -3340,6 +3343,7 @@ He can figure out why
 There’s a charge on my card
 And a cone in my yard
 And my left shoe’s nowhere to be found
+
 Yeah, tomorrow me can solve ’em
 I’m busy screwing up right now
 
@@ -3358,6 +3362,7 @@ Current me says—DO IT!
 Tomorrow me says—WHY?!
 Current me says—ONE MORE!
 Tomorrow me wants to die
+
 But he’s not here
 And I am
 So with all due respect—
@@ -3372,6 +3377,7 @@ He can clean up all the mess
 He can check my bank account
 And somehow work this whole thing out
 While I’m making memories I’ll forget
+
 Yeah, tomorrow me can solve ’em
 He ain’t disappointed yet
 
@@ -3379,6 +3385,7 @@ He ain’t disappointed yet
 
 Good luck, buddy
 You got this
+
 …probably.
 `
   },
