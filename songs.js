@@ -167,6 +167,7 @@ You call me up when the clock strikes two,
 Say you’re wide awake with nothing to do.
 You tell yourself that you’re only a friend,
 But we both know how the story will end.
+
 You wear that halo like it still fits right,
 But angels don’t come knocking this late at night.
 You swear you’re leaving, then you pull me near,
@@ -196,6 +197,7 @@ Sunday morning, suddenly you’re a saint,
 Washing off the evidence, hiding every stain.
 You promise heaven you’ve been born again,
 Then Friday night you’re at my door by ten.
+
 You blame the whiskey, you blame the moon,
 You blame the way I pull you into the room.
 You blame the devil for leading you astray,
@@ -225,6 +227,7 @@ Go on, tell me that you’re done with this,
 Tell me there’s somebody else you’d rather kiss.
 Tell me that your conscience finally won the fight—
 Then tell me why you’re standing at my door tonight.
+
 You can run from the fire, you can run from the flame,
 You can wake up tomorrow and curse my name.
 You can beg forgiveness underneath the morning light—
