@@ -1060,7 +1060,19 @@ Until every voice is found…
     audio: "audio/unwrap-you.mp3",
     cover: "images/unwrap-you.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Unwrap You is a playful Christmas pop anthem that reimagines traditional holiday imagery through flirtatious humor, romantic anticipation, and clever double entendres.
+
+The creative concept was to transform familiar Christmas traditions, including wrapped presents, red bows, snowfall, and the distinction between naughty and nice, into a lighthearted expression of romantic attraction.
+
+A central creative objective was to make the lyrics suggestive without becoming explicit. Playful references to holiday innocence and temptation create an entertaining contrast, allowing the song to appeal to listeners through both its festive atmosphere and its underlying romantic humor.
+
+The recurring declaration, “All I wanna do is unwrap you!” serves as an immediately recognizable musical hook, transforming the familiar excitement of opening Christmas presents into a memorable romantic metaphor.
+
+The musical direction draws inspiration from classic Christmas pop, combining jingling sleigh bells, punchy brass, driving percussion, bouncing rhythms, and soaring vocals. The energetic arrangement and infectious chorus were designed to capture the celebratory atmosphere associated with timeless holiday favorites.
+
+Through human creative direction and generative AI collaboration, my goal was to create an original Christmas song that balances nostalgia with contemporary humor, delivering a festive, flirtatious, and memorable holiday anthem that listeners could return to year after year.
+`,
     lyrics: `
 [Verse 1]
 
@@ -1138,7 +1150,21 @@ All I wanna do is unwrap you!
     audio: "audio/love-fifteen-thirty-forty.mp3",
     cover: "images/love-fifteen-thirty-forty.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Love, Fifteen, Thirty, Forty is a high-energy country song that transforms the scoring system of tennis into an unconventional metaphor for romantic attraction and falling in love.
+
+The creative concept originated from exploring the rhythmic possibilities of auctioneer-style vocal delivery and adapting that technique to the distinctive progression of tennis scoring. The sequence of love, fifteen, thirty, and forty becomes both a storytelling device and the rhythmic foundation of the song.
+
+Throughout the lyrics, tennis terminology, including deuce, advantage, and game, is reimagined through playful romantic wordplay. The dual meaning of “love” provides the central lyrical connection, transforming a score representing zero into the very thing the narrator ultimately hopes to win.
+
+A particularly important creative decision was to increase the lyrical density and speed of successive choruses, creating an increasingly breathless vocal performance that mirrors both the intensity of a competitive tennis match and the excitement of romantic pursuit.
+
+The musical direction draws inspiration from energetic 1990s country music, incorporating Southern-twang vocals, rapid-fire lyrical delivery, fiddle, pedal steel, honky-tonk piano, acoustic guitar, and chicken-pickin’ electric guitar. Strategic musical pauses emphasize key scoring declarations, reinforcing the relationship between the lyrical concept and the arrangement.
+
+Through human creative direction and generative AI collaboration, my goal was to create a distinctive country song that combines athletic terminology, romantic storytelling, technical vocal delivery, and infectious musical energy.
+
+Ultimately, the song celebrates the playful irony that in tennis, love means nothing, but in life, it can mean everything.
+`,
     lyrics: `
 [Verse 1]
 
