@@ -1209,6 +1209,7 @@ You walk in looking like an alibi
 Already rehearsed for when they ask me why
 I swore this time that I’d be sensible
 Then you smiled and made restraint impossible
+
 You’ve got the subtlety of caffeine
 At two A.M. inside my bloodstream
 I know your reputation’s less than pristine
@@ -1227,6 +1228,7 @@ You got me out of my, out of my mind
 One look and I’m losing it every time
 I try to run, but you pull me right back
 Baby, you know just how to make me crack
+
 Out of my, out of my mind
 You’re the kind of wrong that feels so right
 I can’t stop, and I don’t wanna try
@@ -1238,6 +1240,7 @@ My friends have gathered all the evidence
 And They’ve reached a damning consensus
 Apparently my taste is indefensible
 I countered that you’re simply irresistible
+
 You’re like a gorgeous little catastrophe
 A walking lapse in better strategy
 And every time you get too close to me
@@ -1256,6 +1259,7 @@ You got me out of my, out of my mind
 One look and I’m losing it every time
 I try to run, but you pull me right back
 Baby, you know just how to make me crack
+
 Out of my, out of my mind
 You’re the kind of wrong that feels so right
 I can’t stop, and I don’t wanna try
@@ -1274,6 +1278,7 @@ You got me out of my, out of my mind
 One look and I’m losing it every time
 I try to run, but you pull me right back
 Baby, you know just how to make me crack
+
 Out of my, out of my mind
 You’re the kind of wrong that feels so right
 I can’t stop, and I don’t wanna try
