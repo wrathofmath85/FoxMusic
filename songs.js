@@ -1461,6 +1461,7 @@ Wherever you are, that’s where I wanna be
 Under the stars, you’re all I wanna see
 You turn the dark into a million lights
 You make my heart come alive tonight
+
 Wherever you go, I’m running there with you
 Into the unknown, there’s nothing we can’t do
 If this is love, then let it take us far
@@ -1494,6 +1495,7 @@ Wherever you are, that’s where I wanna be
 Under the stars, you’re all I wanna see
 You turn the dark into a million lights
 You make my heart come alive tonight
+
 Wherever you go, I’m running there with you
 Into the unknown, there’s nothing we can’t do
 If this is love, then let it take us far
@@ -1506,6 +1508,7 @@ If every road we know
 Suddenly disappeared
 I’d still know where to go
 As long as you were here
+
 So hold me like the morning
 Is never gonna come
 Tonight we’re young forever
@@ -1520,6 +1523,7 @@ WHEREVER YOU ARE, THAT’S WHERE I WANNA BE
 UNDER THE STARS, YOU’RE ALL I WANNA SEE
 YOU TURN THE DARK INTO A MILLION LIGHTS
 YOU MAKE MY HEART COME ALIVE TONIGHT
+
 WHEREVER YOU GO, I’M RUNNING THERE WITH YOU
 INTO THE UNKNOWN, THERE’S NOTHING WE CAN’T DO
 IF THIS IS LOVE, THEN LET IT TAKE US FAR
