@@ -269,6 +269,7 @@ I used to be the one they’d ask
 “What does that mean?” I’d answer fast
 I kept up with the latest slang
 Knew every phrase the cool kids sang
+
 Now conversations pass me by
 I nod and smile, don’t even try
 I hear “that’s mid” and “it’s all gas”…
@@ -280,6 +281,7 @@ Skibidi this and sigma that
 You say I’m cooked, I don’t react
 Rizz and vibes and “that’s so fire”
 This new language I can’t acquire
+
 “Sus” and “gyatt” and even “delulu”
 Hearing em talk like they practicin voodoo
 It Wasn’t that long ago I felt young…
@@ -291,6 +293,7 @@ I scroll through TikTok late at night
 Trying to learn from short sound bytes
 Call someone “Ohio” when they playin’
 Apparently doesn’t mean they live in Dayton
+
 But deep inside I know the truth
 This isn’t mine, it’s all for youth
 I had my run, I had my call…
@@ -302,6 +305,7 @@ Skibidi this and sigma that
 You say I’m cooked, I don’t react
 Rizz and vibes and “that’s so fire”
 This new language I can’t acquire
+
 “Sus” and “gyatt” and even “delulu”
 Hearing em talk like they practicin voodoo
 It Wasn’t that long ago I felt young…
@@ -320,6 +324,7 @@ Skibidi this and sigma that
 You say I’m cooked, I don’t react
 Rizz and vibes and “that’s so fire”
 This new language I can’t acquire
+
 “Sus” and “gyatt” and even “delulu”
 Hearing em talk like they practicin voodoo
 It Wasn’t that long ago I felt young…
