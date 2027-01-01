@@ -1139,7 +1139,7 @@ I soar!
   },
   {
     title: "Written in the Stars",
-    date: "2026-03-22",
+    date: "2026-03-15",
     genre: "Romantic pop",
     audio: "audio/written-in-the-stars.mp3",
     cover: "images/written-in-the-stars.jpg",
