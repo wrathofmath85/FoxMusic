@@ -2990,6 +2990,7 @@ First date but it don’t feel new
 Got that look like you always do
 Cotton candy and a reckless smile
 Said “trust me, I’ll make it worth your while”
+
 Fingers brush like a spark in the dark
 You pull me closer as we reach the start
 Operator waves, says “step inside”
@@ -3001,6 +3002,7 @@ Strapped in tight, feel your hands on mine
 Hold on now as our worlds align
 Hearts start pounding, slow incline
 Higher and higher, taking our time
+
 Over the edge and we’re freefall bound
 Spinning, screaming as we come unwound
 What a rush, got me electrified
@@ -3012,6 +3014,7 @@ Water gun game and you let me win
 Laugh it off with that reckless grin
 Skee-ball rolling, you run up the score
 Say “want that prize?”—but I want you more
+
 Up we go on the Ferris wheel
 Skyline glowing, it all feels real
 At the top and we both go still
@@ -3023,6 +3026,7 @@ Strapped in tight, feel your hands on mine
 Hold on now as our worlds align
 Hearts start pounding, slow incline
 Higher and higher, taking our time
+
 Over the edge and we’re freefall bound
 Spinning, screaming as we come unwound
 What a rush, got me electrified
@@ -3041,6 +3045,7 @@ Strapped in tight, feel your hands on mine
 Hold on now as our worlds align
 Hearts start pounding, slow incline
 Higher and higher, taking our time
+
 Over the edge and we’re freefall bound
 Spinning, screaming as we come unwound
 What a rush, got me electrified
