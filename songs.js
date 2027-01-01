@@ -2095,7 +2095,17 @@ If I’m extra, baby that’s by design
     audio: "audio/dance-with-me-tonight.mp3",
     cover: "images/dance-with-me-tonight.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Dance with Me Tonight is a euphoric dance-pop anthem that captures the excitement of an unexpected romantic connection and the desire to make a perfect moment last a little longer.
+
+The narrative begins on a Friday night, when an encounter in a crowded room transforms an ordinary evening into an unforgettable experience. The lyrics explore the electricity of mutual attraction, the intimacy of dancing together, and the romantic urgency of wanting just one more song.
+
+The recurring title hook serves as both an invitation and an expression of vulnerability, capturing the universal desire to temporarily escape the outside world and become immersed in a shared experience.
+
+The musical direction combines contemporary dance-pop with the dramatic energy of theatrical music. Powerful female vocals, bright synthesizers, driving percussion, cinematic builds, and an explosive singalong chorus reinforce the emotional intensity of the encounter.
+
+Through human creative direction and generative AI collaboration, my goal was to create an uplifting dance anthem that connects with listeners both emotionally and physically, celebrating the extraordinary possibilities that can emerge from an ordinary night.
+`,
     lyrics: `
 [Verse 1]
 
@@ -2168,11 +2178,23 @@ Dance with me tonight
   },
   {
     title: "Dear Autocorrect",
-    genre: "Comedy",
+    genre: "Pop, comedy",
     audio: "audio/dear-autocorrect.mp3",
     cover: "images/dear-autocorrect.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Dear Autocorrect is a comedic pop song that explores the unintended consequences of relying on technology that is supposedly designed to make our lives easier.
+
+The creative concept was to transform the everyday frustration of autocorrect into an exaggerated narrative in which a seemingly harmless smartphone feature becomes responsible for increasingly disastrous personal and professional situations.
+
+As the story progresses, innocent communication errors escalate into relationship problems, workplace consequences, and misunderstandings between friends. The humor emerges from the contrast between the narrator’s original intentions and the technology’s unpredictable interpretations.
+
+The recurring declaration, “Dear autocorrect — it’s never duck!” serves as the song’s central comedic hook, drawing upon a nearly universal frustration with automated text correction.
+
+The musical direction emphasizes quirky, high-energy pop, incorporating punchy percussion, bouncy basslines, bright electronic textures, playful vocal delivery, and layered harmonies. Electronic glitches and notification-inspired sounds were incorporated into the production concept to reinforce the technological theme.
+
+Through human creative direction and generative AI collaboration, my goal was to create a relatable comedy song that transforms the minor frustrations of modern technology into an entertaining and memorable musical experience.
+`,
     lyrics: `
 [Verse 1]
 
@@ -2243,7 +2265,21 @@ Dear autocorrect — it’s never duck!
     audio: "audio/delusional-confidence.mp3",
     cover: "images/delusional-confidence.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Delusional Confidence explores the idea that confidence does not always need to originate from certainty, achievement, or external validation. Sometimes, believing in ourselves begins with simply deciding to act as though we already do.
+
+The creative concept was to transform the familiar experience of insecurity and self-doubt into a humorous and empowering celebration of exaggerated self-belief.
+
+The lyrics follow a narrator who begins questioning their own limitations and gradually adopts a more confident approach to everyday life. Walking into a room with purpose, smiling at strangers, and embracing attention become expressions of a developing sense of self-worth.
+
+The title deliberately combines two seemingly contradictory concepts. Rather than presenting delusion as a weakness, the song playfully questions whether an unreasonable amount of confidence might occasionally be exactly what we need.
+
+The upbeat pop direction reinforces this transformation through energetic rhythms, expressive vocals, playful lyrical delivery, and an infectious chorus that balances humor with genuine empowerment.
+
+Through human creative direction and generative AI collaboration, my goal was to create an entertaining anthem that encourages listeners to challenge their insecurities without taking themselves too seriously.
+
+Ultimately, Delusional Confidence celebrates the possibility that acting like the person we want to become might be the first step toward actually becoming that person.
+`,
     lyrics: `
 [Verse 1]
 
@@ -2319,7 +2355,19 @@ Let’s just Call it delusional confidence!
     audio: "audio/dream-big.mp3",
     cover: "images/dream-big.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Dream Big is an inspirational anthem that celebrates ambition, courage, and the willingness to imagine a future beyond the limitations of our present circumstances.
+
+The creative concept was to explore the extraordinary potential contained within ordinary individuals and the importance of refusing to allow fear or uncertainty to determine the boundaries of our aspirations.
+
+Throughout the lyrics, imagery involving expansive skies, distant horizons, sparks, and unwritten futures reinforces the idea that possibility is limited more by our willingness to imagine than by our current circumstances.
+
+The recurring invitation to dream bigger than the sky serves as the emotional foundation of the song, transforming a familiar motivational message into an expansive declaration of hope and determination.
+
+The musical direction draws upon the communal energy of tribal-inspired percussion and stadium anthems. Powerful rhythms and an expansive musical atmosphere reinforce the song’s sense of possibility, collective inspiration, and forward momentum.
+
+Through human creative direction and generative AI collaboration, my goal was to create an uplifting anthem that encourages listeners to pursue ambitious goals, embrace uncertainty, and recognize that extraordinary achievements often begin with the courage to imagine something greater.
+`,
     lyrics: `
 [Intro]
 
@@ -2394,7 +2442,19 @@ IF YOU'RE GONNA LIVE AT ALL
     audio: "audio/game-set-match.mp3",
     cover: "images/game-set-match.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Game, Set, Match explores the unexpected experience of falling in love through an extended lyrical metaphor inspired by tennis.
+
+The creative concept was to combine my personal passion for tennis with sincere romantic storytelling, transforming familiar sporting terminology into expressions of emotional vulnerability, attraction, and commitment.
+
+Throughout the lyrics, serves, returns, rallies, and advantages represent the developing connection between two people. Rather than portraying romance as a competition against one another, the song uses the dynamics of tennis to illustrate the importance of chemistry, persistence, and taking emotional risks.
+
+The recurring declaration, “That’s game, that’s set, that’s match!” transforms the familiar announcement of a tennis victory into a celebration of discovering a meaningful romantic connection.
+
+The musical direction balances heartfelt storytelling with an uplifting pop arrangement, allowing intimate moments of reflection to build toward an emotionally expressive and memorable chorus.
+
+Through human creative direction and generative AI collaboration, my goal was to create an original romantic song that connects two personal interests while demonstrating how the language of sport can communicate universal human emotions.
+`,
     lyrics: `
 [Verse 1]
 
@@ -2469,7 +2529,21 @@ Because that’s game, that’s set, that’s match!
     audio: "audio/hot-mess.mp3",
     cover: "images/hot-mess.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Hot Mess is an affectionate and humorous celebration of the wonderfully imperfect people who make our lives more entertaining.
+
+The creative concept was to portray a friend whose unpredictable behavior, chaotic experiences, and occasional social missteps are inseparable from the qualities that make him lovable.
+
+The lyrics explore the contrast between good intentions and questionable execution. Wild Friday nights, awkward comments, and moments of personal chaos create a recognizable portrait of someone who may not always have everything together but consistently finds a way to laugh and bounce back.
+
+The recurring declaration, “That’s my boy—the hot mess,” transforms a phrase often associated with criticism into an expression of genuine affection and acceptance.
+
+An important creative objective was to ensure that the humor felt celebratory rather than judgmental. The narrator recognizes the imperfections of his friend while appreciating the authenticity, resilience, and entertainment that accompany them.
+
+Through human creative direction and generative AI collaboration, my goal was to create a playful, personality-driven song that reminds listeners that the people we love do not need to be perfect.
+
+Sometimes, their imperfections are precisely what make them unforgettable.
+`,
     lyrics: `
 [Intro]
 
@@ -2566,7 +2640,19 @@ He’s the reason we’ve got stories every night
     audio: "audio/hotter-than-your-ex.mp3",
     cover: "images/hotter-than-your-ex.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Hotter Than Your Ex is a playful and unapologetically confident pop song that transforms romantic comparison into a theatrical celebration of self-assurance.
+
+The creative concept was to explore the amusing confidence of someone who believes they represent an undeniable upgrade over a previous romantic partner. Rather than approaching past relationships with insecurity or jealousy, the narrator embraces exaggerated self-belief and flirtatious humor.
+
+The title serves as both the central musical hook and the foundation of the song’s personality. Its deliberately provocative declaration establishes a confident attitude that balances romantic attraction with playful competition.
+
+A central creative objective was to make the narrator’s confidence entertaining rather than genuinely antagonistic, allowing the exaggeration and theatrical delivery to communicate the humor behind the premise.
+
+Through human creative direction and generative AI collaboration, my goal was to create an infectious, personality-driven pop song that celebrates the fun of romantic pursuit, unapologetic confidence, and knowing what you bring to a relationship.
+
+Ultimately, Hotter Than Your Ex embraces the idea that sometimes a little outrageous confidence is part of the attraction.
+`,
     lyrics: `
 [Verse 1]
 
@@ -2638,7 +2724,21 @@ Sorry I’m hotter than your ex
     audio: "audio/hotter-than-your-ex-girl-group.mp3",
     cover: "images/hotter-than-your-ex-girl-group.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Hotter Than Your Ex (Girl Group Version) reimagines a flirtatious anthem of romantic confidence through the distinctive personalities and collective energy of a four-member female vocal group.
+
+The creative objective was to transform the original concept into a performance in which multiple vocal personalities contribute different expressions of confidence, attraction, and playful competitiveness.
+
+Four contrasting personas—commanding, sweet, glamorous, and uninhibited—were developed to create variety within the performance. Traded vocal passages, layered harmonies, and call-and-response interactions allow each personality to contribute to the song’s theatrical character while reinforcing a unified musical identity.
+
+The musical direction draws inspiration from the glossy girl-group pop of the early 2000s, incorporating funky basslines, bright synthesizers, rhythmic guitars, energetic percussion, and tightly arranged vocal harmonies.
+
+Rather than simply reproducing the original song with different vocals, this interpretation uses the dynamics of a vocal ensemble to expand the comedic and musical possibilities of the concept.
+
+Through human creative direction and generative AI collaboration, my goal was to explore how contrasting vocal personalities, arrangement choices, and group dynamics can transform a single lyrical premise into a distinctive musical experience.
+
+The result is a playful celebration of confidence, individuality, and the infectious energy of collaborative pop performance.
+`,
     lyrics: `
 [Verse 1]
 
@@ -2713,7 +2813,21 @@ Sorry i’m hotter than your ex
     audio: "audio/little-wins.mp3",
     cover: "images/little-wins.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Little Wins explores the transformative power of changing how we measure progress and recognize success in our everyday lives.
+
+Rather than focusing on specific accomplishments or extraordinary events, the creative concept centers on a shift in mindset. The song encourages listeners to recognize progress that might otherwise go unnoticed and appreciate the significance of moving forward, even when the destination remains distant.
+
+The emotional foundation of the song lies in the contrast between struggling to recognize personal progress and gradually discovering that meaningful change does not always arrive through dramatic breakthroughs.
+
+The imagery of light emerging through darkness and an expanding horizon reinforces this transformation, symbolizing the renewed perspective that comes from recognizing our own resilience.
+
+The contemporary pop direction was intended to complement this emotional journey, balancing reflective vulnerability with an uplifting sense of possibility.
+
+Through human creative direction and generative AI collaboration, my goal was to create an encouraging anthem for listeners who may feel discouraged by the distance between where they are and where they want to be.
+
+Ultimately, Little Wins is a reminder that progress deserves recognition long before we reach the finish line, and that sometimes the most meaningful victory is learning to see how far we have already come.
+`,
     lyrics: `
 [Verse 1]
 
@@ -2789,7 +2903,21 @@ Little wins got me feeling divine
     audio: "audio/ride-of-my-life.mp3",
     cover: "images/ride-of-my-life.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Ride of My Life is a high-energy anthem that celebrates the exhilaration of fully embracing life’s unpredictable experiences.
+
+The creative concept was to capture the sensation of an electrifying rush through a combination of memorable lyrical phrasing, powerful musical momentum, and an expansive anthemic chorus.
+
+The title transforms the experience of a thrilling ride into a broader metaphor for excitement, spontaneity, and becoming immersed in the present moment.
+
+A central creative objective was to make the musical experience reflect the emotional intensity of the concept. Rather than simply describing excitement through the lyrics, the arrangement was envisioned to create that sensation through energetic rhythms, escalating intensity, and moments of communal, stadium-style celebration.
+
+The recurring declaration, “That’s the ride of my life,” serves as the emotional and musical culmination of that experience.
+
+Through human creative direction and generative AI collaboration, my goal was to create an immersive anthem that invites listeners to participate in its energy and temporarily surrender to the excitement of the moment.
+
+Ride of My Life celebrates the extraordinary feeling of being fully alive and embracing an experience that you never want to end.
+`,
     lyrics: `
 [Verse 1]
 
@@ -2856,11 +2984,27 @@ My god that was - the ride of my life
   },
   {
     title: "This Could’ve Been an Email",
-    genre: "Comedy",
+    genre: "Pop, comedy",
     audio: "audio/this-couldve-been-an-email.mp3",
     cover: "images/this-couldve-been-an-email.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+This Could’ve Been an Email is a comedic workplace anthem that transforms the universal frustration of unnecessary corporate meetings into an entertaining musical experience.
+
+Drawing inspiration from the absurdities of modern office culture, the song explores the disconnect between the stated purpose of workplace meetings and the often unproductive reality of attending them.
+
+The lyrics incorporate recognizable experiences, including technical difficulties, lengthy presentations that communicate very little, corporate buzzwords, awkward virtual interactions, and conversations that repeatedly promise to circle back without reaching a conclusion.
+
+The recurring declaration, “This could’ve been an email,” captures the collective internal monologue of employees who find themselves trapped in meetings that could have been replaced by a few sentences of written communication.
+
+A central creative objective was to balance exaggerated workplace satire with enough recognizable detail to make the humor immediately relatable. The song celebrates the shared absurdity of corporate life rather than targeting any particular individual or organization.
+
+The energetic popular music direction was intended to contrast with the monotony of the meetings being described, transforming professional frustration into a catchy and humorous singalong experience.
+
+Through human creative direction and generative AI collaboration, my goal was to create an original comedy song that gives listeners an entertaining outlet for one of the most recognizable frustrations of modern professional life.
+
+Ultimately, the song says out loud what countless employees are thinking while pretending to pay attention.
+`,
     lyrics: `
 [Intro]
 
@@ -2954,7 +3098,23 @@ You know This could’ve been an email
     audio: "audio/still-we-rise.mp3",
     cover: "images/still-we-rise.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Still We Rise is a cinematic arena anthem that explores the transformation of personal adversity into collective resilience.
+
+The creative concept was to recognize the strength that emerges from experiences of loss, disappointment, and hardship. Rather than suggesting that these experiences should be forgotten, the lyrics embrace them as meaningful parts of the journey toward becoming stronger.
+
+The imagery of scars becoming stories and losses becoming roads reinforces the idea that even our most difficult experiences can contribute to our growth.
+
+A particularly important creative decision was the progression from the individual declaration of “I still rise” to the collective declaration of “Still we rise.” This transformation expands the emotional scope of the song, turning a personal expression of determination into a communal celebration of survival and perseverance.
+
+The musical direction was conceived around the atmosphere of a massive live arena performance, incorporating thunderous drums, soaring electric guitars, powerful lead vocals, gospel-inspired choir harmonies, and dramatic call-and-response passages.
+
+The choir-driven bridge and explosive final chorus were designed to reinforce the transition from individual vulnerability to collective strength.
+
+Through human creative direction and generative AI collaboration, my goal was to create an emotionally powerful anthem that makes listeners feel connected to something greater than themselves.
+
+Ultimately, Still We Rise reminds us that we are not defined by the experiences that broke us, but by our determination to stand again.
+`,
     lyrics: `
 [Verse 1]
 
@@ -3081,11 +3241,25 @@ Still we rise…
   },
   {
     title: "Tomorrow Me’s Problem",
-    genre: "Comedy",
+    genre: "R&B pop, comedy",
     audio: "audio/tomorrow-mes-problem.mp3",
     cover: "images/tomorrow-mes-problem.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Tomorrow Me’s Problem is a humorous and unapologetically carefree pop song that explores the tendency to prioritize immediate gratification while conveniently outsourcing the consequences to our future selves.
+
+The creative concept was to treat the narrator’s present and future identities as though they were two separate individuals, with one enjoying the excitement of impulsive decisions and the other being responsible for managing the aftermath.
+
+The lyrics incorporate relatable examples of questionable decision-making, including spending too much money, staying out too late, and communicating with a former romantic partner despite knowing better.
+
+The recurring title hook transforms procrastination and impulsiveness into a playful personal philosophy. Rather than pretending these decisions are responsible, the narrator openly acknowledges the consequences while humorously refusing to deal with them in the present.
+
+The musical direction combines sleek pop and R&B influences with deep bass, electronic percussion, conversational vocal delivery, and an infectious rhythmic chorus. The confident and playful performance reinforces the narrator’s willingness to embrace temporary irresponsibility.
+
+Through human creative direction and generative AI collaboration, my goal was to create a relatable comedy song that captures the amusing contradiction between knowing what we should do and choosing to do something considerably more entertaining.
+
+Ultimately, Tomorrow Me’s Problem celebrates the ridiculous negotiations we have with ourselves when responsibility and immediate enjoyment collide.
+`,
     lyrics: `
 [Verse 1]
 
