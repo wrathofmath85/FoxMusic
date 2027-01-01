@@ -1942,6 +1942,7 @@ Rise and shine, im ready to roll
 But Everyone else is in crisis mode
 Group chat blowing up my phone
 Somebody’s drama, not my own
+
 Boss wants answers, “ASAP”
 But WiFi’s down, no chance of that
 Coworker talking, going on absurd
@@ -1953,6 +1954,7 @@ You want me stressing, losing sleep
 Drowning in it way too deep
 But I just smile, sip my drink
 Let you spiral, let you overthink
+
 You say the sky is falling down
 You say the world is spinning ‘round
 You can keep your issues, I don’t want ‘em
@@ -1964,6 +1966,7 @@ Friend calls me up to console,
 Says his boss is bein’ an a-hole
 Another crying ‘bout her ex,
 Same old story, same old text
+
 Breaking news and trending feeds
 Everybody’s got their own needs
 But it’s not my job, you deal with it
@@ -1975,10 +1978,16 @@ You want me stressing, losing sleep
 Drowning in it way too deep
 But I just smile, sip my drink
 Let you spiral, let you overthink
+
 You say the sky is falling down
 You say the world is spinning ‘round
 You can keep your issues, I don’t want ‘em
 That’s a big bowl of not my problem
+
+[Bridge]
+
+Used to carry all that weight
+Put everyone’s drama on my plate
 Now I let it roll right by
 Wave goodbye and don’t ask why
 
@@ -1988,6 +1997,7 @@ You want me stressing, losing sleep
 Drowning in it way too deep
 But I just smile, sip my drink
 Let you spiral, let you overthink
+
 You say the sky is falling down
 You say the world is spinning ‘round
 You can keep your issues, I don’t want ‘em
