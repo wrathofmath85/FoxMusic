@@ -252,7 +252,7 @@ But tonight I’ll be the reason that you know you lied.
   },
   {
     title: "Get Off My Lawn",
-    date: "2026-04-05 09:31",
+    date: "2026-03-31",
     genre: "Pop-punk, comedy",
     audio: "audio/get-off-my-lawn.mp3",
     cover: "images/get-off-my-lawn.jpg",
@@ -421,7 +421,7 @@ You made a choice—and I got betrayed
   },
   {
     title: "Thunder",
-    date: "2026-09-02 17:51",
+    date: "2026-03-22",
     genre: "Stadium anthem",
     audio: "audio/thunder.mp3",
     cover: "images/thunder.jpg",
@@ -517,7 +517,7 @@ Thunder
   },
   {
     title: "Who I’m Meant to Be",
-    date: "2026-09-02 13:00",
+    date: "2026-03-13",
     genre: "Pop anthem",
     audio: "audio/who-im-meant-to-be.mp3",
     cover: "images/who-im-meant-to-be.jpg",
@@ -611,7 +611,7 @@ This is who I’m meant to be.
   },
   {
     title: "Freud Me Once, Freud Me Twice",
-    date: "2026-09-02 03:06",
+    date: "2026-08-26",
     genre: "Dance-pop, comedy",
     audio: "audio/freud-me-once.mp3",
     cover: "images/freud-me-once.jpg",
@@ -931,7 +931,7 @@ And I’m done waiting for my turn
   },
   {
     title: "One Small Decision",
-    date: "2026-04-17 14:16",
+    date: "2026-03-22",
     genre: "Country",
     audio: "audio/one-small-decision.mp3",
     cover: "images/one-small-decision.jpg",
@@ -1035,7 +1035,7 @@ Begins with one small decision
   },
   {
     title: "Phoenix",
-    date: "2026-09-02 04:10",
+    date: "2026-02-23",
     genre: "Cinematic rock",
     audio: "audio/phoenix.mp3",
     cover: "images/phoenix.jpg",
@@ -1139,7 +1139,7 @@ I soar!
   },
   {
     title: "Written in the Stars",
-    date: "2026-09-02 20:14",
+    date: "2026-03-22",
     genre: "Romantic pop",
     audio: "audio/written-in-the-stars.mp3",
     cover: "images/written-in-the-stars.jpg",
@@ -1592,7 +1592,7 @@ Wherever you are
   },
   {
     title: "Greek God",
-    date: "2026-12-25 08:24",
+    date: "2026-11-18",
     genre: "Pop, comedy",
     audio: "audio/greek-god.mp3",
     cover: "images/greek-god.jpg",   // optional: upload art to the images folder
@@ -1818,7 +1818,7 @@ Until every voice is found…
   },
   {
     title: "Unwrap You",
-    date: "2026-11-03 09:56",
+    date: "2026-11-02",
     genre: "Holiday, pop",
     audio: "audio/unwrap-you.mp3",
     cover: "images/unwrap-you.jpg",
@@ -2185,7 +2185,7 @@ If I’m extra, baby that’s by design
   },
   {
     title: "Dance with Me Tonight",
-    date: "2026-09-02 09:39",
+    date: "2026-03-14",
     genre: "Dance-pop",
     audio: "audio/dance-with-me-tonight.mp3",
     cover: "images/dance-with-me-tonight.jpg",
@@ -2279,7 +2279,7 @@ Dance with me tonight
   },
   {
     title: "Dear Autocorrect",
-    date: "2026-04-11 18:09",
+    date: "2026-04-08",
     genre: "Pop, comedy",
     audio: "audio/dear-autocorrect.mp3",
     cover: "images/dear-autocorrect.jpg",
@@ -2554,7 +2554,7 @@ IF YOU'RE GONNA LIVE AT ALL
   },
   {
     title: "Game, Set, Match",
-    date: "2026-09-02 03:52",
+    date: "2026-02-22",
     genre: "Romantic pop",
     audio: "audio/game-set-match.mp3",
     cover: "images/game-set-match.jpg",
@@ -2754,7 +2754,7 @@ He’s the reason we’ve got stories every night
   },
   {
     title: "Hotter Than Your Ex",
-    date: "2026-07-01 08:28",
+    date: "2026-06-30",
     genre: "Pop",
     audio: "audio/hotter-than-your-ex.mp3",
     cover: "images/hotter-than-your-ex.jpg",
@@ -2838,7 +2838,7 @@ Sorry I’m hotter than your ex
   },
   {
     title: "Hotter Than Your Ex (Girl Group Version)",
-    date: "2026-07-01 06:14",
+    date: "2026-06-30",
     genre: "Pop",
     audio: "audio/hotter-than-your-ex-girl-group.mp3",
     cover: "images/hotter-than-your-ex-girl-group.jpg",
