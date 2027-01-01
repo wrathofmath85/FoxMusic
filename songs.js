@@ -737,6 +737,7 @@ You walked in looking like a loaded gun,
 I rolled my eyes, you said, “Oh, this’ll be fun.”
 We know exactly how this night will end,
 You’ll cross the line, I’ll cross it back again.
+
 You know the buttons underneath my skin,
 I know the trouble hiding in your grin.
 We could be smart, we could just walk away—
@@ -762,6 +763,7 @@ You say I’m arrogant, I say you’re insane,
 You light the fuse then act like I’m to blame.
 We’ve broken up at least a hundred times,
 But every time we leave, our bodies change our minds.
+
 Your friends all say that I’m your worst mistake,
 Mine say you’re one I really shouldn’t make.
 They’re probably right, but what the hell do they know?
