@@ -436,6 +436,7 @@ The future that I pictured
 Started fading into gray
 Every door I tried to open
 Slowly drifting shut one day
+
 But the louder grew the silence
 And the harder fell the night
 Something deep inside was waking
@@ -447,6 +448,7 @@ Hear the distant storm calling
 Feel the darkness closing in
 My heartbeat pounding louder
 Like a war drum in the wind
+
 When the sky was crashing down
 When the rain was pulling me under
 I didn’t run from the storm
@@ -458,6 +460,7 @@ There were flowers on the casket
 And a quiet in the air
 Like the world kept spinning onward
 But you somehow weren’t there
+
 And the voice inside kept asking
 If I’d ever find my way
 But the darker grew the questions
@@ -469,6 +472,7 @@ Hear the distant storm calling
 Feel the darkness closing in
 My heartbeat pounding louder
 Like a war drum in the wind
+
 When the sky was crashing down
 When the rain was pulling me under
 I didn’t run from the storm
@@ -487,14 +491,18 @@ Hear the distant storm calling
 Feel the darkness closing in
 My heartbeat pounding louder
 Like a war drum in the wind
+
 When the sky was crashing down
 When the rain was pulling me under
 I didn’t run from the storm
 I became the thunder
+
 Thunder
 Thunder
+
 I became the thunder
 Thunder
+
 I became the thunder
 Thunder
 `
