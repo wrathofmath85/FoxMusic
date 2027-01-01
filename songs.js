@@ -421,7 +421,7 @@ You made a choice—and I got betrayed
   },
   {
     title: "Thunder",
-    date: "2026-03-22",
+    date: "2026-03-15",
     genre: "Stadium anthem",
     audio: "audio/thunder.mp3",
     cover: "images/thunder.jpg",
