@@ -2179,6 +2179,7 @@ Every song was feeling loud
 People shouting through the crowd
 Friday night in overdrive
 City glowing after five
+
 Then you turned and looked at me
 Like a spark of electricity
 In a moment I could tell
@@ -2190,6 +2191,7 @@ Dance with me tonight
 Don’t let go, just hold me tight
 Feel the rhythm in your chest
 Like a heartbeat out of breath
+
 Dance with me tonight
 Eyes shining in the moonlight
 If this moment’s all we get
@@ -2201,6 +2203,7 @@ Now we’re laughing way too loud
 Spinning circles through the crowd
 Every song feels made for us
 Every touch electric hush
+
 Every beat pulls us along
 Like we’ve known this all along
 Like the music always knew
@@ -2212,6 +2215,7 @@ Dance with me tonight
 Don’t let go, just hold me tight
 Feel the rhythm in your chest
 Like a heartbeat out of breath
+
 Dance with me tonight
 Eyes shining in the moonlight
 If this moment’s all we get
@@ -2223,6 +2227,7 @@ Lights are fading, music low
 But I don’t wanna let you go
 If this night is all we share
 Let’s pretend the world’s not there
+
 Just one more song, just one more spin
 Let the night begin again
 
@@ -2232,13 +2237,18 @@ Dance with me tonight
 Don’t let go, just hold me tight
 Feel the rhythm in your chest
 Like a heartbeat out of breath
+
 Dance with me tonight
 Eyes shining in the moonlight
 If this moment’s all we get
 Don’t let it end just yet
+
 Dance with me tonight
+
 Dance with me tonight
+
 Dance with me tonight
+
 Dance with me tonight
 `
   },
