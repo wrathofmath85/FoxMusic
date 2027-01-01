@@ -1920,7 +1920,21 @@ We started out at love, now he’s servin’ for my heart!
     audio: "audio/big-bowl-of-not-my-problem.mp3",
     cover: "images/big-bowl-of-not-my-problem.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+Big Bowl of Not My Problem is a playful pop anthem that explores the freedom of establishing personal boundaries and refusing to absorb the unnecessary drama of others.
+
+The creative concept was to transform the familiar experience of emotional exhaustion into a humorous celebration of being unapologetically unbothered. Everyday scenarios involving workplace drama, group chats, personal relationships, and social media provide relatable examples of the chaos that people often feel obligated to entertain.
+
+The recurring declaration, “That’s a big bowl of not my problem,” transforms an unconventional expression into a memorable musical hook. The lyrics deliberately contrast the exaggerated urgency of other people’s problems with the narrator’s calm, sarcastic indifference.
+
+Beneath the comedic surface, the bridge introduces a more meaningful reflection on personal growth, acknowledging the emotional burden of carrying other people’s problems and the liberation that comes from learning to let them go.
+
+The musical direction emphasizes upbeat, radio-ready pop, combining funky basslines, punchy percussion, playful conversational vocals, and an infectious singalong chorus. The carefree production reinforces the narrator’s refusal to allow external chaos to disrupt their happiness.
+
+Through human creative direction and generative AI collaboration, my goal was to create an entertaining and empowering anthem that uses humor to communicate the importance of protecting one’s emotional well-being.
+
+Ultimately, the song celebrates the realization that choosing peace does not require solving everyone else’s problems.
+`,
     lyrics: `
 [Verse 1]
 
@@ -1986,7 +2000,21 @@ That’s a big bowl of not my problem
     audio: "audio/by-design.mp3",
     cover: "images/by-design.jpg",
     suno: "",
-    inspiration: ``,
+    inspiration: `
+By Design is a retro-inspired pop anthem that celebrates individuality, unapologetic confidence, and the freedom to embrace a personality that others might consider excessive.
+
+The creative concept was to challenge the negative connotations associated with being “too much” by transforming those perceived imperfections into deliberate expressions of identity. Rather than apologizing for standing out, the narrator celebrates the very qualities that make her distinctive.
+
+The lyrics trace this confidence back to childhood, reflecting on the encouragement of parents who celebrated uniqueness rather than conformity. This personal narrative provides an emotional foundation beneath the song’s playful attitude and theatrical personality.
+
+The central hook, “If I’m extra, baby that’s by design,” reframes extravagance as intentional self-expression rather than something that needs to be corrected. Bold imagery, playful exaggeration, and confident lyrical delivery reinforce the song’s empowering message.
+
+The musical direction combines the nostalgic charm of 1950s pop with contemporary production, incorporating doo-wop harmonies, swinging rhythms, handclaps, walking basslines, bright brass, and expressive female vocals. The vintage diner and jukebox imagery further establishes a cohesive relationship between the lyrical narrative and musical identity.
+
+Through human creative direction and generative AI collaboration, my goal was to create an infectious, personality-driven pop anthem that balances nostalgic musical influences with a contemporary message of self-acceptance.
+
+Ultimately, By Design reminds listeners that standing out is not a character flaw, and sometimes being too much is exactly the right amount.
+`,
     lyrics: `
 [Verse 1]
 
