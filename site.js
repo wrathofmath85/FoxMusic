@@ -5,8 +5,11 @@
   const PAUSE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg>';
   // The colors of the music staff, left to right. Each song gets the next one.
   const COLORS = ["#f0a04b", "#d9c14a", "#6cc777", "#4fb3d9", "#7d8cf0", "#b27ae0", "#e8776a"];
-  const shown = SONGS.filter(s => s.audio || s.suno)
-    .sort((a, b) => a.title.localeCompare(b.title, "en", { numeric: true }));
+  const SORTS = {
+    date: (a, b) => (b.date || "").localeCompare(a.date || "") || SORTS.title(a, b),
+    title: (a, b) => a.title.localeCompare(b.title, "en", { numeric: true })
+  };
+  const shown = SONGS.filter(s => s.audio || s.suno).sort(SORTS.date);
   const GENRES = { Pop: /pop\b(?!-punk)/i, Comedy: /comedy/i, Rock: /rock|punk/i, Dance: /dance/i, Anthems: /anthem/i, Country: /country/i, Holiday: /holiday/i };
   let playable = shown.filter(s => s.audio);
   let queue = playable, current = null;
@@ -15,6 +18,10 @@
     const n = Object.assign(document.createElement(tag), props);
     n.append(...kids);
     return n;
+  }
+  function niceDate(text) {
+    const [y, m, d] = (text || "").slice(0, 10).split("-").map(Number);
+    return y && m && d ? new Date(y, m - 1, d).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
   }
   const clock = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
 
@@ -58,7 +65,7 @@
       disc.style.backgroundImage = `url("${song.cover}")`;
     }
     const note = song.audio ? song.genre : "Listen on Suno";
-    const label = el("span", {}, el("b", { textContent: song.title }), el("small", { textContent: note }));
+    const label = el("span", {}, el("b", { textContent: song.title }), el("small", {}, el("span", { textContent: note }), el("span", { textContent: niceDate(song.date) })));
     let main;
     if (song.audio) {
       main = el("button", { className: "song", type: "button" }, disc, label);
@@ -112,7 +119,9 @@
   });
 
   // Genre buttons. Play all and Shuffle use whatever is showing.
+  let genre = "All";
   function filter(name) {
+    genre = name;
     const match = s => name === "All" || GENRES[name].test(s.genre);
     shown.forEach(s => { s.item.hidden = !match(s); });
     playable = shown.filter(s => s.audio && match(s));
@@ -123,7 +132,14 @@
     b.onclick = () => filter(name);
     $("genres").append(b);
   });
-  filter("All");
+  function sortBy(how) {
+    shown.sort(SORTS[how]);
+    $("songs").append(...shown.map(s => s.item));
+    $("sort").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.sort === how)));
+    filter(genre);
+  }
+  $("sort").querySelectorAll("button").forEach(b => { b.onclick = () => sortBy(b.dataset.sort); });
+  sortBy("date");
 
   $("actions").hidden = !playable.length;
   $("all").onclick = () => { queue = playable; play(queue[0]); };

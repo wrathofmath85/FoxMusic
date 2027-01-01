@@ -1,7 +1,8 @@
 // ─────────────────────────────────────────────────────────────
 // THIS IS THE ONLY FILE YOU NEED TO EDIT.
 // To add a song, copy one whole { ... }, block and change it.
-// The site sorts songs A to Z by itself, so the order here does not matter.
+// The site sorts songs by date (or A to Z), so the order here does not matter.
+// Write dates as year-month-day, like "2026-12-25". A time after it is optional.
 // The genre buttons look for these words in "genre": pop, comedy, rock (or punk),
 // dance, anthem, country, holiday. A song can match more than one.
 // audio (or a Suno link). Anything else left empty is just hidden.
@@ -12,6 +13,7 @@
 const SONGS = [
   {
     title: "Make It Weird",
+    date: "2026-08-20 11:32",
     genre: "Rock",
     audio: "audio/make-it-weird.mp3",
     cover: "images/make-it-weird.jpg",
@@ -147,6 +149,7 @@ MAKE! IT! WEIRD!
   },
   {
     title: "Bad Idea",
+    date: "2026-08-22 21:21",
     genre: "Dark pop",
     audio: "audio/bad-idea.mp3",
     cover: "images/bad-idea.jpg",
@@ -249,6 +252,7 @@ But tonight I’ll be the reason that you know you lied.
   },
   {
     title: "Get Off My Lawn",
+    date: "2026-04-05 09:31",
     genre: "Pop-punk, comedy",
     audio: "audio/get-off-my-lawn.mp3",
     cover: "images/get-off-my-lawn.jpg",
@@ -335,6 +339,7 @@ Man, I’m getting old— damn kids, get off my lawn!
   },
   {
     title: "Betrayed",
+    date: "2026-04-22 08:40",
     genre: "Cinematic pop",
     audio: "audio/betrayed.mp3",
     cover: "images/betrayed.jpg",
@@ -416,6 +421,7 @@ You made a choice—and I got betrayed
   },
   {
     title: "Thunder",
+    date: "2026-09-02 17:51",
     genre: "Stadium anthem",
     audio: "audio/thunder.mp3",
     cover: "images/thunder.jpg",
@@ -511,6 +517,7 @@ Thunder
   },
   {
     title: "Who I’m Meant to Be",
+    date: "2026-09-02 13:00",
     genre: "Pop anthem",
     audio: "audio/who-im-meant-to-be.mp3",
     cover: "images/who-im-meant-to-be.jpg",
@@ -604,6 +611,7 @@ This is who I’m meant to be.
   },
   {
     title: "Freud Me Once, Freud Me Twice",
+    date: "2026-09-02 03:06",
     genre: "Dance-pop, comedy",
     audio: "audio/freud-me-once.mp3",
     cover: "images/freud-me-once.jpg",
@@ -750,6 +758,7 @@ Fuck
   },
   {
     title: "Kiss Me Like You Hate Me",
+    date: "2026-09-28 10:57",
     genre: "Rock",
     audio: "audio/kiss-me-like-you-hate-me.mp3",
     cover: "images/kiss-me-like-you-hate-me.jpg",
@@ -840,6 +849,7 @@ Like I hate you too.
   },
   {
     title: "Letting Go",
+    date: "2026-06-25 13:16",
     genre: "Pop",
     audio: "audio/letting-go.mp3",
     cover: "images/letting-go.jpg",
@@ -921,6 +931,7 @@ And I’m done waiting for my turn
   },
   {
     title: "One Small Decision",
+    date: "2026-04-17 14:16",
     genre: "Country",
     audio: "audio/one-small-decision.mp3",
     cover: "images/one-small-decision.jpg",
@@ -1024,6 +1035,7 @@ Begins with one small decision
   },
   {
     title: "Phoenix",
+    date: "2026-09-02 04:10",
     genre: "Cinematic rock",
     audio: "audio/phoenix.mp3",
     cover: "images/phoenix.jpg",
@@ -1127,6 +1139,7 @@ I soar!
   },
   {
     title: "Written in the Stars",
+    date: "2026-09-02 20:14",
     genre: "Romantic pop",
     audio: "audio/written-in-the-stars.mp3",
     cover: "images/written-in-the-stars.jpg",
@@ -1214,6 +1227,7 @@ Written in the stars
   },
   {
     title: "Out of My Mind",
+    date: "2026-08-23 18:53",
     genre: "Dance-pop",
     audio: "audio/out-of-my-mind.mp3",
     cover: "images/out-of-my-mind.jpg",
@@ -1316,6 +1330,7 @@ You got me out of my, out of my mind
   },
   {
     title: "No Permission Needed",
+    date: "2026-08-19 11:01",
     genre: "Arena rock",
     audio: "audio/no-permission-needed.mp3",
     cover: "images/no-permission-needed.jpg",
@@ -1459,6 +1474,7 @@ What was I waiting for?
   },
   {
     title: "Wherever You Are",
+    date: "2026-08-20 10:21",
     genre: "Dance-pop",
     audio: "audio/wherever-you-are.mp3",
     cover: "images/wherever-you-are.jpg",
@@ -1576,6 +1592,7 @@ Wherever you are
   },
   {
     title: "Greek God",
+    date: "2026-12-25 08:24",
     genre: "Pop, comedy",
     audio: "audio/greek-god.mp3",
     cover: "images/greek-god.jpg",   // optional: upload art to the images folder
@@ -1708,6 +1725,7 @@ Oh my God!
   },
   {
     title: "Shake the Whole Damn Ground",
+    date: "2026-06-30 18:47",
     genre: "Pop rock",
     audio: "audio/shake-the-whole-damn-ground.mp3",
     cover: "images/shake-the-whole-damn-ground.jpg",
@@ -1800,6 +1818,7 @@ Until every voice is found…
   },
   {
     title: "Unwrap You",
+    date: "2026-11-03 09:56",
     genre: "Holiday, pop",
     audio: "audio/unwrap-you.mp3",
     cover: "images/unwrap-you.jpg",
@@ -1890,6 +1909,7 @@ All I wanna do is unwrap you!
   },
   {
     title: "Love, Fifteen, Thirty, Forty",
+    date: "2026-09-26 16:00",
     genre: "Country, comedy",
     audio: "audio/love-fifteen-thirty-forty.mp3",
     cover: "images/love-fifteen-thirty-forty.jpg",
@@ -1983,6 +2003,7 @@ We started out at love, now he’s servin’ for my heart!
   },
   {
     title: "Big Bowl of Not My Problem",
+    date: "2026-04-07 13:11",
     genre: "Pop, comedy",
     audio: "audio/big-bowl-of-not-my-problem.mp3",
     cover: "images/big-bowl-of-not-my-problem.jpg",
@@ -2073,6 +2094,7 @@ That’s a big bowl of not my problem
   },
   {
     title: "By Design",
+    date: "2026-03-18 22:10",
     genre: "Retro pop",
     audio: "audio/by-design.mp3",
     cover: "images/by-design.jpg",
@@ -2163,6 +2185,7 @@ If I’m extra, baby that’s by design
   },
   {
     title: "Dance with Me Tonight",
+    date: "2026-09-02 09:39",
     genre: "Dance-pop",
     audio: "audio/dance-with-me-tonight.mp3",
     cover: "images/dance-with-me-tonight.jpg",
@@ -2256,6 +2279,7 @@ Dance with me tonight
   },
   {
     title: "Dear Autocorrect",
+    date: "2026-04-11 18:09",
     genre: "Pop, comedy",
     audio: "audio/dear-autocorrect.mp3",
     cover: "images/dear-autocorrect.jpg",
@@ -2344,6 +2368,7 @@ Dear autocorrect — it’s never duck!
   },
   {
     title: "Delusional Confidence",
+    date: "2026-04-06 20:04",
     genre: "Pop anthem",
     audio: "audio/delusional-confidence.mp3",
     cover: "images/delusional-confidence.jpg",
@@ -2439,6 +2464,7 @@ Let’s just Call it delusional confidence!
   },
   {
     title: "Dream Big",
+    date: "2026-03-18 10:49",
     genre: "Tribal anthem",
     audio: "audio/dream-big.mp3",
     cover: "images/dream-big.jpg",
@@ -2528,6 +2554,7 @@ IF YOU'RE GONNA LIVE AT ALL
   },
   {
     title: "Game, Set, Match",
+    date: "2026-09-02 03:52",
     genre: "Romantic pop",
     audio: "audio/game-set-match.mp3",
     cover: "images/game-set-match.jpg",
@@ -2615,6 +2642,7 @@ Because that’s game, that’s set, that’s match!
   },
   {
     title: "Hot Mess",
+    date: "2026-04-23 07:01",
     genre: "Pop anthem",
     audio: "audio/hot-mess.mp3",
     cover: "images/hot-mess.jpg",
@@ -2726,6 +2754,7 @@ He’s the reason we’ve got stories every night
   },
   {
     title: "Hotter Than Your Ex",
+    date: "2026-07-01 08:28",
     genre: "Pop",
     audio: "audio/hotter-than-your-ex.mp3",
     cover: "images/hotter-than-your-ex.jpg",
@@ -2809,6 +2838,7 @@ Sorry I’m hotter than your ex
   },
   {
     title: "Hotter Than Your Ex (Girl Group Version)",
+    date: "2026-07-01 06:14",
     genre: "Pop",
     audio: "audio/hotter-than-your-ex-girl-group.mp3",
     cover: "images/hotter-than-your-ex-girl-group.jpg",
@@ -2896,6 +2926,7 @@ Sorry i’m hotter than your ex
   },
   {
     title: "Little Wins",
+    date: "2026-03-24 09:55",
     genre: "Feel-good pop",
     audio: "audio/little-wins.mp3",
     cover: "images/little-wins.jpg",
@@ -2994,6 +3025,7 @@ Little wins got me feeling divine
   },
   {
     title: "Ride of My Life",
+    date: "2026-03-29 14:22",
     genre: "Pop",
     audio: "audio/ride-of-my-life.mp3",
     cover: "images/ride-of-my-life.jpg",
@@ -3086,6 +3118,7 @@ My god that was - the ride of my life
   },
   {
     title: "This Could’ve Been an Email",
+    date: "2026-04-05 11:00",
     genre: "Pop, comedy",
     audio: "audio/this-couldve-been-an-email.mp3",
     cover: "images/this-couldve-been-an-email.jpg",
@@ -3201,6 +3234,7 @@ You know This could’ve been an email
   },
   {
     title: "Still We Rise",
+    date: "2026-08-20 08:54",
     genre: "Stadium anthem",
     audio: "audio/still-we-rise.mp3",
     cover: "images/still-we-rise.jpg",
@@ -3348,6 +3382,7 @@ Still we rise…
   },
   {
     title: "Tomorrow Me’s Problem",
+    date: "2026-08-20 12:31",
     genre: "R&B pop, comedy",
     audio: "audio/tomorrow-mes-problem.mp3",
     cover: "images/tomorrow-mes-problem.jpg",
@@ -3476,6 +3511,7 @@ You got this
   },
   {
     title: "You Too",
+    date: "2026-04-06 11:48",
     genre: "Pop, comedy",
     audio: "audio/you-too.mp3",
     cover: "images/you-too.jpg",
