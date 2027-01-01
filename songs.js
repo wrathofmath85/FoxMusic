@@ -1472,6 +1472,10 @@ Cuz I know better than you how it’s supposed to be
 changin’ word after word now im outta luck
 Dear autocorrect — it’s never duck!
 
+[Bridge]
+
+Now I reread everything I send
+Like ten times over just to pretend
 That I’m in control of what I type…
 But autocorrect still runs my life
 
@@ -1717,7 +1721,7 @@ Because that’s game, that’s set, that’s match!
     title: "Hot Mess",
     genre: "Pop anthem",
     audio: "audio/hot-mess.mp3",
-    cover: "",
+    cover: "images/hot-mess.jpg",
     suno: "",
     inspiration: ``,
     lyrics: `
@@ -1814,7 +1818,7 @@ He’s the reason we’ve got stories every night
     title: "Hotter Than Your Ex",
     genre: "Pop",
     audio: "audio/hotter-than-your-ex.mp3",
-    cover: "",
+    cover: "images/hotter-than-your-ex.jpg",
     suno: "",
     inspiration: ``,
     lyrics: `
