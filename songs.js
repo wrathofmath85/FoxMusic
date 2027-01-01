@@ -3077,6 +3077,7 @@ Ultimately, the song says out loud what countless employees are thinking while p
 Monday morning, just logged in
 Calendar alert said “quick sync up”
 Don’t have enough coffee in my cup
+
 Again it’s  “just a high-level view”
 But I swear we’re drowning in déjà vu
 Every week we discuss the very same points
@@ -3095,6 +3096,7 @@ Thirty slides, still no decisions made
 You booked an hour just to get paid
 “Great thoughts, team” — we nod and smile
 I’ve been Dead inside for the longest while
+
 Next time just say what you mean
 Skip the fluff, and keep it clean
 All this talk and we still derail
@@ -3106,6 +3108,7 @@ You know This could’ve been an email
 We all just stare at our tiny screens
 “I’ll take silence as a no”
 If this dont end soon i might lose control
+
 “Let’s align on next steps here”
 Been saying that line for the last year
 No decisions and no clear end
@@ -3124,6 +3127,7 @@ Thirty slides, still no decisions made
 You booked an hour just to get paid
 “Great thoughts, team” — we nod and smile
 I’ve been Dead inside for the longest while
+
 Next time just say what you mean
 Skip the fluff, and keep it clean
 All this talk and we still derail
@@ -3142,6 +3146,7 @@ Thirty slides, still no decisions made
 You booked an hour just to get paid
 “Great thoughts, team” — we nod and smile
 I’ve been Dead inside for the longest while
+
 Next time just say what you mean
 Skip the fluff, and keep it clean
 All this talk and we still derail
