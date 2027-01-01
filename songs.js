@@ -11,8 +11,8 @@ const SONGS = [
   {
     title: "Make It Weird",
     genre: "Rock",
-    audio: "",
-    cover: "",
+    audio: "audio/make-it-weird.mp3",
+    cover: "images/make-it-weird.jpg",
     suno: "",
     inspiration: `
 Make It Weird is a celebration of individuality and a rebellion against the fear of being judged. It explores how often we sacrifice joy, spontaneity, and authentic self-expression in an effort to fit in.
@@ -25,13 +25,119 @@ Through human creative direction and generative AI collaboration, the goal was t
 
 Life is too short for ordinary. Make it weird.
 `,
-    lyrics: ``
+    lyrics: `
+[Intro]
+
+MAKE! IT! WEIRD!
+
+(Hey! Hey!) Make it weird!
+
+[Verse 1]
+
+I spent too many Friday nights
+Trying to get the whole thing right
+Said the right words, wore the right clothes
+Stayed inside the lines somebody else chose
+But nobody remembers safe
+Nobody tells those stories anyway
+So if they’re gonna talk when I disappear
+Give ’em something good to hear
+
+[Pre-Chorus]
+
+Wear the shirt that’s way too loud
+Dance like hell and draw a crowd
+Life’s too short to play it cool
+So here’s my brand-new golden rule—
+
+[Chorus]
+
+MAKE IT WEIRD!
+Sing too loud, laugh too hard
+Dance barefoot in your neighbor’s yard
+MAKE IT WEIRD!
+Take the long way home
+Call your friends and lose your phone
+We’re only here for a couple of years
+So raise your glass and face your fears
+If they’re gonna stare, give ‘em something to see
+Life’s too short for ordinary
+(Hey! Hey!) Make it weird!
+(Hey! Hey!) Make it weird!
+MAKE! IT! WEIRD!
+
+(Hey! Hey!) Make it weird!
+
+So kiss somebody
+Call your mother
+Wear the sequins
+Love each other
+Take the picture
+Buy the ticket
+If your heart says go
+Go with it!
+
+[Pre-Chorus]
+
+Wear the shirt that’s way too loud
+Dance like hell and draw a crowd
+Life’s too short to play it cool
+Everybody knows the rule—
+
+[Chorus]
+
+MAKE IT WEIRD!
+Sing too loud, laugh too hard
+Dance barefoot in your neighbor’s yard
+MAKE IT WEIRD!
+Take the long way home
+Call your friends and lose your phone
+We’re only here for a couple of years
+So raise your glass and face your fears
+If they’re gonna stare, give ‘em something to see
+Life’s too short for ordinary
+
+[Bridge]
+
+When you’re eighty-something years old
+You won’t wish you’d done what you were told
+You won’t miss the nights you stayed inside
+You’ll miss the chances you never tried
+
+So kiss somebody
+Call your mother
+Wear the sequins
+Love each other
+Take the picture
+Buy the ticket
+If your heart says go
+Go with it!
+
+[Final Chorus]
+
+MAKE IT WEIRD!
+Sing too loud, laugh too hard
+Dance barefoot in your neighbor’s yard
+MAKE IT WEIRD!
+Let ‘em roll their eyes
+We’re not getting out of here alive!
+We’re only here for a couple of years
+So love too much and lose your fears
+If they’re gonna stare, give ‘em something to see
+Life’s too short for ordinary
+MAKE IT LOUD!
+MAKE IT YOURS!
+MAKE A MESS THEY CAN’T IGNORE!
+There’s a million ways to disappear—
+But while you’re here…
+MAKE! IT! WEIRD!
+`
   },
   {
     title: "Bad Idea",
     genre: "Dark pop",
-    audio: "",
-    cover: "",
+    audio: "audio/bad-idea.mp3",
+    cover: "images/bad-idea.jpg",
     suno: "",
     inspiration: `
 Bad Idea explores the irresistible attraction of something we know we should resist, told from the unconventional perspective of temptation itself.
@@ -44,7 +150,87 @@ The songwriting was developed to balance theatrical storytelling with an accessi
 
 Through human creative direction and generative AI collaboration, the goal was to transform a familiar theme of forbidden attraction into a distinctive, character-driven pop song that invites listeners to embrace the contradiction, even when they know better.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+You call me up when the clock strikes two,
+Say you’re wide awake with nothing to do.
+You tell yourself that you’re only a friend,
+But we both know how the story will end.
+You wear that halo like it still fits right,
+But angels don’t come knocking this late at night.
+You swear you’re leaving, then you pull me near,
+You know I’m trouble, but you want me here.
+
+[Pre-Chorus]
+
+You can tell yourself you came to say goodbye,
+You can dress it up in one more pretty lie.
+But every time you swear that we are through,
+You end up right back here like you always do.
+
+[Chorus]
+
+I’m a bad idea, but I’m your favorite one,
+The mistake you keep on making when the daylight’s gone.
+You can swear me off, say tonight’s the final time,
+But your hands keep finding their way back to mine.
+I’m a bad idea, and you know it’s true,
+But everything that’s wrong feels so damn right to you.
+So tomorrow you can swear this was our last goodbye—
+But tonight I’ll be the reason that you know you lied.
+
+[Verse 2]
+
+Sunday morning, suddenly you’re a saint,
+Washing off the evidence, hiding every stain.
+You promise heaven you’ve been born again,
+Then Friday night you’re at my door by ten.
+You blame the whiskey, you blame the moon,
+You blame the way I pull you into the room.
+You blame the devil for leading you astray,
+But funny how you never turn and walk away.
+
+[Pre-Chorus]
+
+You can tell yourself you came to say goodbye,
+You can dress it up in one more pretty lie.
+You know exactly what you came here to do,
+So don’t blame the devil when the devil looks like you.
+
+[Chorus]
+
+I’m a bad idea, but I’m your favorite one,
+The mistake you keep on making when the daylight’s gone.
+You can swear me off, say tonight’s the final time,
+But your hands keep finding their way back to mine.
+I’m a bad idea, and you know it’s true,
+But everything that’s wrong feels so damn right to you.
+So tomorrow you can swear this was our last goodbye—
+But tonight I’ll be the reason that you know you lied.
+
+[Bridge]
+
+Go on, tell me that you’re done with this,
+Tell me there’s somebody else you’d rather kiss.
+Tell me that your conscience finally won the fight—
+Then tell me why you’re standing at my door tonight.
+You can run from the fire, you can run from the flame,
+You can wake up tomorrow and curse my name.
+You can beg forgiveness underneath the morning light—
+But if loving me is wrong, then be wrong tonight.
+
+[Final Chorus]
+
+I’m a bad idea, but I’m your favorite one,
+The mistake you keep on making when the daylight’s gone.
+You can swear me off a thousand different times,
+But your hands keep finding their way back to mine.
+I’m a bad idea, and you know it’s true,
+But nothing that is good ever felt this good to you.
+So tomorrow you can swear this was our last goodbye—
+But tonight I’ll be the reason that you know you lied.
+`
   },
   {
     title: "Get Off My Lawn",
@@ -130,8 +316,8 @@ Man, I’m getting old— damn kids, get off my lawn!
   {
     title: "Betrayed",
     genre: "Cinematic pop",
-    audio: "",
-    cover: "",
+    audio: "audio/betrayed.mp3",
+    cover: "images/betrayed.jpg",
     suno: "",
     inspiration: `
 Betrayed explores the emotional consequences of discovering that someone you trusted made a deliberate choice to break that trust. Inspired by a personal experience, the song deliberately leaves the circumstances ambiguous, allowing listeners to connect the narrative to their own experiences of disappointment, rejection, and betrayal.
@@ -144,16 +330,146 @@ The bridge marks a transition from questioning another person’s actions to rec
 
 Through human creative direction and generative AI collaboration, the goal was to create a performance that makes the listener feel the progression from vulnerability to anger and, ultimately, empowerment.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+We were locked in like it never bends
+More than close, yeah, we were more than friends
+Same damn jokes, same point of view
+Never thought I’d have to question you
+Through the highs and every low we faced
+Always thought you’d hold your place
+If you told me then I would’ve laughed
+Never saw the moment it would crack
+
+[Chorus]
+
+Guess I was part of a trade-off plan
+You weighed it out and chose your hand
+No hesitation, no second glance
+Just walked away when you got the chance
+I won’t pretend that I’m surprised
+Just took a minute to recognize
+You didn’t slip or misbehave
+You made a choice—and I got betrayed
+
+[Verse 2]
+
+Now I see it with a clearer head
+All the things I wish I would’ve said
+Every time I gave you more than fair
+You were halfway never really there
+I won’t ignore what I can see
+You showed your truth eventually
+No more guessing, no more blind
+I won’t be second next time
+
+[Chorus]
+
+Guess I was part of a trade-off plan
+You weighed it out and chose your hand
+No hesitation, no second glance
+Just walked away when you got the chance
+I won’t pretend that I’m surprised
+Just took a minute to recognize
+You didn’t slip or misbehave
+You made a choice—and I got betrayed
+
+[Bridge]
+
+I’m done chasing what won’t stay
+You cleared the path when you walked away
+I know my worth, I won’t downgrade
+I’m stronger now from the way you played
+
+[Chorus]
+
+Guess I was part of a trade-off plan
+You weighed it out and chose your hand
+No hesitation, no second glance
+Just walked away when you got the chance
+I won’t pretend that I’m surprised
+Just took a minute to recognize
+You didn’t slip or misbehave
+You made a choice—and I got betrayed
+`
   },
   {
     title: "Thunder",
     genre: "Stadium anthem",
-    audio: "",
-    cover: "",
+    audio: "audio/thunder.mp3",
+    cover: "images/thunder.jpg",
     suno: "",
     inspiration: ``,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+The future that I pictured
+Started fading into gray
+Every door I tried to open
+Slowly drifting shut one day
+But the louder grew the silence
+And the harder fell the night
+Something deep inside was waking
+Getting ready for the fight
+
+[Chorus]
+
+Hear the distant storm calling
+Feel the darkness closing in
+My heartbeat pounding louder
+Like a war drum in the wind
+When the sky was crashing down
+When the rain was pulling me under
+I didn’t run from the storm
+I became the thunder
+
+[Verse 2]
+
+There were flowers on the casket
+And a quiet in the air
+Like the world kept spinning onward
+But you somehow weren’t there
+And the voice inside kept asking
+If I’d ever find my way
+But the darker grew the questions
+The more I refused to break
+
+[Chorus]
+
+Hear the distant storm calling
+Feel the darkness closing in
+My heartbeat pounding louder
+Like a war drum in the wind
+When the sky was crashing down
+When the rain was pulling me under
+I didn’t run from the storm
+I became the thunder
+
+[Bridge]
+
+Every scar became a story
+Every tear became a spark
+Every moment i was breaking
+Lit a fire in the dark
+
+[Chorus]
+
+Hear the distant storm calling
+Feel the darkness closing in
+My heartbeat pounding louder
+Like a war drum in the wind
+When the sky was crashing down
+When the rain was pulling me under
+I didn’t run from the storm
+I became the thunder
+Thunder
+Thunder
+I became the thunder
+Thunder
+I became the thunder
+Thunder
+`
   },
   {
     title: "Who I’m Meant to Be",
@@ -797,8 +1113,8 @@ You got me out of my, out of my mind
   {
     title: "No Permission Needed",
     genre: "Arena rock",
-    audio: "",
-    cover: "",
+    audio: "audio/no-permission-needed.mp3",
+    cover: "images/no-permission-needed.jpg",
     suno: "",
     inspiration: `
 No Permission Needed explores the realization that constantly seeking approval from others can prevent us from living authentically. The song follows a narrator who has spent years minimizing his identity, accommodating expectations, and suppressing his own desires to avoid disappointing others.
@@ -811,13 +1127,129 @@ The cinematic arena-rock direction reinforces this transformation through restra
 
 Through human creative direction and generative AI collaboration, my goal was to create an empowering rock anthem that reminds listeners that authenticity is not something others must approve of, and that life is too valuable to spend waiting for permission to live it.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+I spent too long with my hand on the brake
+Making myself small for somebody’s sake
+Reading every room, trying not to offend
+Bending so far I forgot where I end
+I kept my thunder locked under my tongue
+Saved all the living for when I’d become
+Somebody worthy, somebody sure
+Then I woke up and I wanted more
+
+[Pre-Chorus]
+
+So if the door won’t open
+I’ll take it off the wall
+I’m done asking nicely
+I’m done asking at all
+
+[Chorus]
+
+I don’t need permission
+I don’t need a sign
+I’m done standing in the shadows
+Of a life that should be mine
+Let ’em talk, let ’em wonder
+Let ’em say I’ve gone too far
+I spent too many years forgetting
+Who the hell I really am
+So turn it up, I’m ready
+I’ve got nothing left to prove
+This life ain’t an audition
+I’ve got nothing left to lose
+No permission needed
+No approval anymore
+If this is what it feels like living
+What was I waiting for?
+
+[Verse 2]
+
+I used to count every bridge I could burn
+Now I count every lesson I learned
+Some people love you when you play their part
+Then disappear when you follow your heart
+Well, I can’t control who stays or goes
+Can’t make a garden from somebody’s stones
+But I can choose what I carry ahead
+And leave what doesn’t deserve me for dead
+
+[Pre-Chorus]
+
+So if they call me reckless
+Maybe reckless is alright
+I’d rather lose their blessing
+Than lose another night
+
+[Chorus]
+
+I don’t need permission
+I don’t need a sign
+I’m done standing in the shadows
+Of a life that should be mine
+Let ’em talk, let ’em wonder
+Let ’em say I’ve gone too far
+I spent too many years forgetting
+Who the hell I really am
+So turn it up, I’m ready
+I’ve got nothing left to prove
+This life ain’t an audition
+I’ve got nothing left to lose
+No permission needed
+No approval anymore
+If this is what it feels like living
+What was I waiting for?
+
+[Bridge]
+
+Maybe I’ll get it wrong
+Maybe I’ll lose my way
+Maybe the plans I make tonight
+Won’t make it through the day
+But I’d rather chase a thousand roads
+And know that I was free
+Than spend another goddamn year
+Being who they wanted me to be
+
+No more waiting
+No more someday
+No more asking
+“Is this okay?”
+
+[Final Chorus]
+
+I DON’T NEED PERMISSION
+I DON’T NEED A SIGN
+I’m done standing in the shadows
+THIS WHOLE DAMN LIFE IS MINE
+Let ’em talk, let ’em wonder
+Let ’em say I’ve gone too far
+I didn’t fight this hard to get here
+Just to hide the battle scars
+So turn it up, I’m ready
+Let the whole world hear the truth
+This life ain’t an audition
+And I’ve got nothing left to prove
+No permission needed
+No approval anymore
+If this is what it feels like living—
+What the hell was I waiting for?
+
+[Outro]
+
+No permission
+No permission
+No permission needed anymore
+What was I waiting for?
+`
   },
   {
     title: "Wherever You Are",
     genre: "Dance-pop",
-    audio: "",
-    cover: "",
+    audio: "audio/wherever-you-are.mp3",
+    cover: "images/wherever-you-are.jpg",
     suno: "",
     inspiration: `
 Wherever You Are explores the idea that home is not defined by geography, familiar surroundings, or physical possessions, but by the emotional connection we share with someone we love.
@@ -830,7 +1262,101 @@ The arrangement balances emotional vulnerability with musical celebration. An en
 
 Through human creative direction and generative AI collaboration, my goal was to create a song that connects with listeners both emotionally and physically, celebrating the universal desire for love, connection, and belonging through the uplifting power of dance music.
 `,
-    lyrics: ``
+    lyrics: `
+[Verse 1]
+
+I was running through the days like they were all the same
+Neon nights and empty rooms, forgetting every name
+Then you walked into the moment, everything went still
+Now I know what I was missing, now I know I always will
+
+[Pre-Chorus]
+
+When you pull me closer
+The whole world disappears
+I can hear forever
+Every time you’re here
+
+[Chorus]
+
+Wherever you are, that’s where I wanna be
+Under the stars, you’re all I wanna see
+You turn the dark into a million lights
+You make my heart come alive tonight
+Wherever you go, I’m running there with you
+Into the unknown, there’s nothing we can’t do
+If this is love, then let it take us far
+My heart is home
+Wherever you are
+
+[Post-Chorus]
+
+Oh-oh-oh, wherever you are
+Oh-oh-oh, wherever you are
+My heart is home
+Wherever you are
+
+[Verse 2]
+
+We could drive until the sunrise paints the highway gold
+Laugh until we’re breathless, never doing what we’re told
+I don’t need a perfect ending, I don’t need to know
+If your hand is here inside mine, anywhere can feel like home
+
+[Pre-Chorus]
+
+When you pull me closer
+The whole world disappears
+I can hear forever
+Every time you’re here
+
+[Chorus]
+
+Wherever you are, that’s where I wanna be
+Under the stars, you’re all I wanna see
+You turn the dark into a million lights
+You make my heart come alive tonight
+Wherever you go, I’m running there with you
+Into the unknown, there’s nothing we can’t do
+If this is love, then let it take us far
+My heart is home
+Wherever you are
+
+[Bridge]
+
+If every road we know
+Suddenly disappeared
+I’d still know where to go
+As long as you were here
+So hold me like the morning
+Is never gonna come
+Tonight we’re young forever
+Tonight we’re only one
+
+Wherever you are…
+Wherever you are…
+
+[Final Chorus]
+
+WHEREVER YOU ARE, THAT’S WHERE I WANNA BE
+UNDER THE STARS, YOU’RE ALL I WANNA SEE
+YOU TURN THE DARK INTO A MILLION LIGHTS
+YOU MAKE MY HEART COME ALIVE TONIGHT
+WHEREVER YOU GO, I’M RUNNING THERE WITH YOU
+INTO THE UNKNOWN, THERE’S NOTHING WE CAN’T DO
+IF THIS IS LOVE, THEN LET IT TAKE US FAR
+MY HEART IS HOME
+WHEREVER YOU ARE
+
+[Outro]
+
+Oh-oh-oh, wherever you are
+Oh-oh-oh, wherever you are
+Through every night
+No matter how far
+My heart is home
+Wherever you are
+`
   },
   {
     title: "Greek God",
@@ -2226,6 +2752,244 @@ You know This could’ve been an email
 [Outro]
 
 “…alright, I’ll give everyone five minutes back…”
+`
+  },
+  {
+    title: "Still We Rise",
+    genre: "Stadium anthem",
+    audio: "audio/still-we-rise.mp3",
+    cover: "images/still-we-rise.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+I’ve been the last one standing
+When everybody left
+I’ve carried things in silence
+I never should’ve kept
+I’ve watched the doors slam shut
+I’ve heard them say, “Give in”
+But every time they counted me out
+Something woke up within
+
+[Pre-Chorus]
+
+I didn’t come this far
+Just to come this far
+So strike the match
+Raise the lights
+Let ’em see exactly who we are
+
+[Chorus]
+
+I STILL RISE!
+When the whole world says I’m done
+I STILL RISE!
+Like a fire to the sun
+You can knock me down
+You can drag me through the night
+But when the morning comes
+I’ll be standing in the light
+
+STILL WE RISE!
+STILL WE RISE!
+
+You can take your best shot—
+I’m still alive!
+
+[Verse 2]
+
+Every scar became a story
+Every loss became a road
+Every time I thought I’d break
+I learned how much I could hold
+I don’t need your permission
+I don’t need your applause
+I finally learned the strongest heart
+Is one that knows what it’s for
+
+[Pre-Chorus]
+
+I didn’t come this far
+Just to come this far
+So strike the match
+Raise the lights
+Let ’em see exactly who we are
+
+[Chorus]
+
+I STILL RISE!
+When the whole world says I’m done
+I STILL RISE!
+Like a fire to the sun
+You can knock me down
+You can drag me through the night
+But when the morning comes
+I’ll be standing in the light
+
+STILL WE RISE!
+STILL WE RISE!
+
+You can take your best shot—
+I’m still alive!
+
+[Bridge]
+
+We are not the things that broke us
+We are not the words they said
+We are every single moment
+We got back up again
+
+For every door that closed—
+
+WE RISE!
+
+For every dream they stole—
+
+WE RISE!
+
+For every night we thought
+We’d never make it home—
+
+[Final Chorus]
+
+WE STILL RISE!
+When the whole world says we’re done
+WE STILL RISE!
+A million voices becoming one
+You can knock us down
+You can drag us through the night
+But when the morning comes
+WE’LL BE STANDING IN THE LIGHT!
+
+STILL WE RISE!
+STILL WE RISE!
+STILL WE RISE!
+STILL WE RISE!
+
+STILL WE RISE!
+STILL WE RISE!
+STILL WE RISE!
+STILL WE RISE!
+
+Oh, I’m still aliiiiive!
+
+STILL!
+WE!
+RIIIIISE!
+
+[Outro]
+
+Still we rise…
+Still we rise…
+`
+  },
+  {
+    title: "Tomorrow Me’s Problem",
+    genre: "Comedy",
+    audio: "audio/tomorrow-mes-problem.mp3",
+    cover: "images/tomorrow-mes-problem.jpg",
+    suno: "",
+    inspiration: ``,
+    lyrics: `
+[Verse 1]
+
+I got twelve bucks left and I’m buying the round
+Got work at eight, but I’m not slowing down
+My phone’s on three, my gas light’s on
+Those both sound like problems for later on
+I should go home, I should call it a night
+I should probably make one good choice in my life
+But somebody said, “You wanna stay?”
+And apparently I’m very easy to persuade
+
+[Pre-Chorus]
+
+I know how this ends
+I’ve seen this show
+But that’s eight hours from now
+So what do I know?
+
+[Chorus]
+
+That’s tomorrow me’s problem
+And I don’t really like that guy
+He can deal with the headache
+He can figure out why
+There’s a charge on my card
+And a cone in my yard
+And my left shoe’s nowhere to be found
+Yeah, tomorrow me can solve ’em
+I’m busy screwing up right now
+
+[Verse 2]
+
+Bought concert tickets in another state
+Non-refundable—cool, that’s great
+Texted my ex just a question mark
+At two-oh-six in the morning—smart
+Signed up for something, don’t know what
+There’s a confirmation email, so good luck
+I’ve got absolutely no regrets
+Mostly ’cause the consequences haven’t happened yet
+
+[Pre-Chorus]
+
+Could I stop myself?
+Probably, yeah
+But personal growth
+Sounds boring as hell
+
+[Chorus]
+
+That’s tomorrow me’s problem
+And I don’t really like that guy
+He can deal with the headache
+He can figure out why
+There’s a charge on my card
+And a cone in my yard
+And my left shoe’s nowhere to be found
+Yeah, tomorrow me can solve ’em
+I’m busy screwing up right now
+
+[Post-Chorus]
+
+Not my problem!
+Not right now!
+Future me’ll figure it out!
+Not my problem!
+Not today!
+That poor bastard’s on his way!
+
+[Bridge]
+
+Current me says—DO IT!
+Tomorrow me says—WHY?!
+Current me says—ONE MORE!
+Tomorrow me wants to die
+But he’s not here
+And I am
+So with all due respect—
+Fuck that man!
+
+[Final Chorus]
+
+That’s tomorrow me’s problem
+And I wish that dude the best
+He can answer all the emails
+He can clean up all the mess
+He can check my bank account
+And somehow work this whole thing out
+While I’m making memories I’ll forget
+Yeah, tomorrow me can solve ’em
+He ain’t disappointed yet
+
+[Outro]
+
+Good luck, buddy
+You got this
+…probably.
 `
   }
 ];
