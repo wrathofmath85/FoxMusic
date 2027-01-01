@@ -787,8 +787,6 @@ Right now, baby, do me a favor—
 If loving me’s the last thing you wanna do,
 Kiss me like you hate me
 Like I hate you too.
-Kiss me like you hate me
-Like I hate you too.
 
 [Verse 2]
 
@@ -996,11 +994,6 @@ Now it’s flights to different cities
 Views I never thought I’d see
 Funny how a Friday night
 Rewrites who you get to be
-
-Different house and a different view
-Different person loving you
-Every life we ever live
-Begins with one small decision
 
 [Bridge]
 
@@ -2257,10 +2250,6 @@ Don’t let it end just yet
 Dance with me tonight
 
 Dance with me tonight
-
-Dance with me tonight
-
-Dance with me tonight
 `
   },
   {
@@ -2378,7 +2367,6 @@ Ultimately, Delusional Confidence celebrates the possibility that acting like th
 Woke up lookin’ like I always do
 Same old mirror, same point of view
 Picked apart every little single thing
-Like it’s a flaw I’m supposed to change
 Like it’s a flaw I’m supposed to change
 
 Heard that voice in the back of my mind
@@ -2775,7 +2763,6 @@ If he asks, just wish him best
 Boy, the choice is obvious.
 He’s your history, I’m your next
 Sorry I’m hotter than your ex
-Sorry I’m hotter than your ex
 
 [Verse 2]
 
@@ -2862,8 +2849,6 @@ If she asks, just wish her best
 Boy, the choice is obvious
 She’s your history, I’m your next
 Sorry i’m hotter than your ex
-She’s your history, I’m your next
-Sorry i’m hotter than your ex
 
 [Verse 2]
 
@@ -2886,8 +2871,6 @@ That’s a simple little fact
 If she asks, just wish her best
 Boy, the choice is obvious
 She’s your history, i’m your next
-Sorry i’m hotter than your ex
-Sorry i’m hotter than your ex
 Sorry i’m hotter than your ex
 
 [Bridge]
@@ -3238,6 +3221,11 @@ Through human creative direction and generative AI collaboration, my goal was to
 Ultimately, Still We Rise reminds us that we are not defined by the experiences that broke us, but by our determination to stand again.
 `,
     lyrics: `
+[Intro]
+
+Ohhh-ohhh…
+Ohhh-ohhh…
+
 [Verse 1]
 
 I’ve been the last one standing
@@ -3338,11 +3326,6 @@ You can knock us down
 You can drag us through the night
 But when the morning comes
 WE’LL BE STANDING IN THE LIGHT!
-
-STILL WE RISE!
-STILL WE RISE!
-STILL WE RISE!
-STILL WE RISE!
 
 STILL WE RISE!
 STILL WE RISE!
