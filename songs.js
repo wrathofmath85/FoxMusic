@@ -2084,6 +2084,7 @@ Growing up, I was loud and bright
 In a world that played it way too quiet
 Other kids tried to blend right in
 Not me, I turned it up to ten
+
 Mama said “go steal the show”
 Daddy said “let the whole world know”
 Knew from the start I was brave and bold
@@ -2095,6 +2096,7 @@ Click-clack rhythm on a checkered floor
 Jukebox jumping, gimme more more more
 Got that swing in the way I move
 Little bit wild with a lot to prove
+
 If you wanted simple, I’m not your kind
 I’m the whole damn show every time
 Too much lip gloss, too much shine
@@ -2106,6 +2108,7 @@ Walk in late, all eyes on me
 Little bit of a scene, naturally
 Whispers flying but I don’t care
 I can feel ‘em all stop and stare
+
 Now I move like I own the room
 Same bright spark, same loud boom
 People try hard but they can’t ignore
@@ -2117,6 +2120,7 @@ Click-clack rhythm on a checkered floor
 Jukebox jumping, gimme more more more
 Got that swing in the way I move
 Little bit wild with a lot to prove
+
 If you wanted simple, I’m not your kind
 I’m the whole damn show every time
 Too much lip gloss, too much shine
@@ -2135,6 +2139,7 @@ Click-clack rhythm on a checkered floor
 Jukebox jumping, gimme more more more
 Got that swing in the way I move
 Little bit wild with a lot to prove
+
 If you wanted simple, I’m not your kind
 I’m the whole damn show every time
 Too much lip gloss, too much shine
