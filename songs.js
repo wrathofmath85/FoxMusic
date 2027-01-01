@@ -2780,6 +2780,7 @@ I don’t need your validation
 Built my own reputation
 Confidence looks best on me
 That’s the only recipe
+
 Pretty face and sharp reply
 Keep ‘em guessing, wondering why
 If you blink, you’ll miss your chance
@@ -2793,9 +2794,9 @@ I don’t chase, i just attract
 That’s a simple little fact
 If she asks, just wish her best
 Boy, the choice is obvious
-She’s your history, I’m  your next
+She’s your history, I’m your next
 Sorry i’m hotter than your ex
-She’s your history, I’m  your next
+She’s your history, I’m your next
 Sorry i’m hotter than your ex
 
 [Verse 2]
@@ -2804,6 +2805,7 @@ I’m the headline, not the rumor
 Little sweet with extra humor
 No comparison to make
 I’m the standard, raise the stakes
+
 Laugh too loud, dance too wild
 Never cared to play it mild
 Life’s a party, life’s a mess
