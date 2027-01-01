@@ -605,6 +605,7 @@ Doctor, I’ve been having thoughts.
 Inappropriate thoughts.
 Recurring thoughts.
 About you
+
 Is that bad?
 
 [Verse 1]
@@ -613,6 +614,7 @@ He walked in, now I need analysis
 One little look caused paralysis
 My superego said, “Have some class”
 My id said, “damn, look at that ass —”
+
 Psychologically, I’m doing fine
 Clinically? He should be mine
 Call it projection, call it fate
@@ -631,6 +633,7 @@ Freud me once, Freud me twice
 Tell me why I like bad advice
 Read my mind, analyze
 See the lust burning in my eyes
+
 Freud me once, Freud me twice
 Tell me why wrong feels so right
 Ego, id, super-me
@@ -642,7 +645,9 @@ Freud, Freud, Freud me
 Psychoanalyze my body
 Freud, Freud, Freud me
 Tell me ’bout my mommy—
+
 No.
+
 We’re not doing that.
 
 [Verse 2]
@@ -651,6 +656,7 @@ Ring the bell, I’m ready to go
 Pavlov would be proud as hell
 One look from you, I’m conditioned quick
 you’re my favorite stimulus
+
 Inkblot left, inkblot right
 Every single one looks like him tonight
 Maybe that says something deep
@@ -669,6 +675,7 @@ Freud me once, Freud me twice
 Tell me why I like bad advice
 Read my mind, analyze
 See the lust burning in my eyes
+
 Freud me once, Freud me twice
 Tell me why wrong feels so right
 Ego, id, super-me
@@ -679,7 +686,9 @@ Baby, you’re my favorite pathology
 According to Freud,
 every decision we make
 is driven by unconscious desire.
+
 So technically…
+
 This is science.
 
 [Breakdown]
@@ -688,9 +697,11 @@ My id says yes
 My EGO says wait
 My SUPEREGO says
 “This is a terrible mistake”
+
 My id says yes
 Ego says maybe
 Superego left the building—
+
 So come and get me, baby!
 
 [Final Chorus]
@@ -699,6 +710,7 @@ Freud me once, Freud me twice
 My better judgement’s paralyzed
 Read my mind, analyze
 You’re the only thought I can’t rationalize
+
 Freud me once, Freud me twice
 Please tell me why im so enticed
 Ego, id, super-me
