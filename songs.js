@@ -2898,6 +2898,7 @@ Woke up late, the room’s a mess
 Phone at two percent or less
 Burnt my toast and lost my sock
 Already racing ‘round the clock
+
 Missed the turn I always take
 Double back for my mistake
 I Take a breath, I let it be
@@ -2909,6 +2910,7 @@ Discovered money in my jeans
 Dancing in between the scenes
 Singing wrong but feeling right
 Living room concert every single night
+
 Green traffic lights all the way back home
 Buzzing phone, knowing I’m not alone
 Life don’t need a grand design
@@ -2920,6 +2922,7 @@ Walking out, the sky turns gray
 No umbrella, soaked halfway
 Jump inside, turn on the car
 Check engine light, won’t get far
+
 Dinner’s going, feeling good
 Then the power cuts, kills the mood
 I Shake it off, I let it be
@@ -2931,6 +2934,7 @@ Discovered money in my jeans
 Dancing in between the scenes
 Singing wrong but feeling right
 Living room concert every single night
+
 Green traffic lights all the way back home
 Buzzing phone, knowing I’m not alone
 Life don’t need a grand design
@@ -2949,14 +2953,20 @@ Discovered money in my jeans
 Dancing in between the scenes
 Singing wrong but feeling right
 Living room concert every single night
+
 Green traffic lights all the way back home
 Buzzing phone, knowing I’m not alone
 Life don’t need a grand design
 Little wins got me feeling divine
+
 Feeling divine
+
 Oh yea
+
 Always divine
+
 Woo!
+
 Little wins got me feeling divine
 `
   },
